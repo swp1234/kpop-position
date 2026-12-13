@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kpop-position-v8-storycard';
+const CACHE_NAME = 'kpop-position-v8-storycard-bridge225';
 const ASSETS = [
     './',
     './index.html',
