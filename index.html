@@ -24,19 +24,8 @@
 
     <!-- hreflang for multilingual SEO -->
     <link rel="canonical" href="https://dopabrain.com/kpop-position/">
-    <link rel="alternate" hreflang="ko" href="https://dopabrain.com/kpop-position/?lang=ko">
-    <link rel="alternate" hreflang="en" href="https://dopabrain.com/kpop-position/">
-    <link rel="alternate" hreflang="zh" href="https://dopabrain.com/kpop-position/?lang=zh">
-    <link rel="alternate" hreflang="hi" href="https://dopabrain.com/kpop-position/?lang=hi">
-    <link rel="alternate" hreflang="ru" href="https://dopabrain.com/kpop-position/?lang=ru">
-    <link rel="alternate" hreflang="ja" href="https://dopabrain.com/kpop-position/?lang=ja">
-    <link rel="alternate" hreflang="es" href="https://dopabrain.com/kpop-position/?lang=es">
-    <link rel="alternate" hreflang="pt" href="https://dopabrain.com/kpop-position/?lang=pt">
-    <link rel="alternate" hreflang="id" href="https://dopabrain.com/kpop-position/?lang=id">
-    <link rel="alternate" hreflang="tr" href="https://dopabrain.com/kpop-position/?lang=tr">
-    <link rel="alternate" hreflang="de" href="https://dopabrain.com/kpop-position/?lang=de">
-    <link rel="alternate" hreflang="fr" href="https://dopabrain.com/kpop-position/?lang=fr">
-    <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/kpop-position/">
+<link rel="alternate" hreflang="en" href="https://dopabrain.com/kpop-position/">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/kpop-position/">
     <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
 
     <!-- Twitter Card -->
@@ -194,14 +183,14 @@
 </head>
 <body>
     <!-- Skip to main content link for keyboard users -->
-    <a href="#main-content" class="skip-link" data-i18n="app.skipLink">Skip to main</a>
+    <a href="#main-content" class="skip-link" data-i18n="app.skipLink">Skip to main content</a>
     <div id="quiz-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <div class="app-loader" id="app-loader">
         <div class="loader-content">
             <div class="loader-emoji">🎤</div>
             <div class="loader-spinner"></div>
-            <div class="loader-text" data-i18n="app.loading">로딩 중...</div>
+            <div class="loader-text" data-i18n="app.loading">Loading…</div>
         </div>
     </div>
 
@@ -232,17 +221,17 @@
     <div id="intro-screen" class="screen active">
         <div class="intro-container dx-intro">
             <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/persona/kpop-position.svg" alt="" width="240" height="180"></div>
-            <h1 class="intro-title" data-i18n="intro.title">K-POP Position Test</h1>
+            <h1 class="intro-title" data-i18n="intro.title">K-POP Role Quiz</h1>
             <p class="intro-subtitle" data-i18n="intro.subtitle">Which K-POP idol position are you?<br>Find out with 12 fun questions!</p>
-            <p class="quiz-boundary" data-i18n="boundary.intro">Playful entertainment quiz · not an official role, personality test, or talent assessment.</p>
+            <p class="quiz-boundary" data-i18n="boundary.intro">Playful entertainment quiz · not an official agency casting or talent evaluation.</p>
 
             <!-- Result Preview Carousel -->
             <div class="result-carousel" aria-live="polite">
                 <div class="carousel-track">
-                    <div class="carousel-item" data-i18n="engage.result1">Main Vocal -- Powerful Voice</div>
-                    <div class="carousel-item" data-i18n="engage.result2">Lead Dancer -- Choreography Master</div>
-                    <div class="carousel-item" data-i18n="engage.result3">Visual -- Face of the Group</div>
-                    <div class="carousel-item" data-i18n="engage.result4">All-Rounder -- Multi-Talented Star</div>
+                    <div class="carousel-item" data-i18n="engage.result1">Main Vocal — High-note power and emotional delivery</div>
+                    <div class="carousel-item" data-i18n="engage.result2">Main Dancer — Center of synchronized stage choreography</div>
+                    <div class="carousel-item" data-i18n="engage.result3">Visual — Unforgettable aura and photogenic presence</div>
+                    <div class="carousel-item" data-i18n="engage.result4">All-Rounder — Complete mastery across vocal, rap, and dance</div>
                 </div>
             </div>
 
@@ -253,10 +242,10 @@
             </div>
             <div class="intro-preview-question">
                 <span class="preview-label" data-i18n="intro.previewLabel">Q1.</span>
-                <span class="preview-text" data-i18n="intro.previewQuestion">When you go to karaoke with friends?</span>
+                <span class="preview-text" data-i18n="intro.previewQuestion">When you go to karaoke with friends, what do you do?</span>
             </div>
-            <button id="btn-start" class="btn-start btn-start-pulse" data-i18n="intro.startBtn">Find My Position - It's Free</button>
-            <p class="micro-copy" data-i18n="intro.microCopy">About 2 min · Instant shareable results</p>
+            <button id="btn-start" class="btn-start btn-start-pulse" data-i18n="intro.startBtn">Find My Position - Free</button>
+            <p class="micro-copy" data-i18n="intro.microCopy">About 2 min · Instant shareable result</p>
         </div>
     </div>
 
@@ -279,7 +268,7 @@
             <div class="loading-bar">
                 <div id="loading-fill" class="loading-fill"></div>
             </div>
-            <p id="loading-text" class="loading-text" data-i18n="loading.text">포지션 데이터를 분석 중...</p>
+            <p id="loading-text" class="loading-text" data-i18n="loading.text">Analyzing your position scores…</p>
         </div>
     </div>
 
@@ -297,50 +286,50 @@
 
             <!-- Description -->
             <div class="result-card result-boundary-card">
-                <h3 data-i18n="result.playfulHeading">🎤 Playful result</h3>
+                <h3 data-i18n="result.playfulHeading">🎤 Your K-POP Role Result</h3>
                 <p id="result-desc" class="result-desc"></p>
-                <p class="result-boundary-note" data-i18n="boundary.result">This result describes only the answer pattern in this attempt. It is not an official K-POP role or a personality or talent assessment.</p>
-                <p class="result-boundary-note tie-rule-note" data-i18n="boundary.tieRule">If labels tie, a deterministic hash of this attempt's answer sequence chooses among only the tied labels. The same answers produce the same result, and the first label is not automatically favored.</p>
+                <p class="result-boundary-note" data-i18n="boundary.result">This result reflects your 12 answer choices in this session. It is not an official K-POP role assignment or talent test.</p>
+                <p class="result-boundary-note tie-rule-note" data-i18n="boundary.tieRule">Ties are resolved fairly via a deterministic answer hash to prevent position bias.</p>
             </div>
 
             <!-- Spectrum Bars -->
             <div class="result-card spectrum-section">
-                <h3 data-i18n="result.spectrumHeading">📊 Answer score spectrum</h3>
+                <h3 data-i18n="result.spectrumHeading">📊 Position Compatibility Spectrum</h3>
                 <div id="spectrum-bars" class="spectrum-bars"></div>
-                <p class="spectrum-note" data-i18n="boundary.spectrum">These bars compare only your 12 answers. They are relative scores, not population percentiles.</p>
+                <p class="spectrum-note" data-i18n="boundary.spectrum">These bars show the relative distribution of your 12 answers, not general population percentiles.</p>
             </div>
 
             <!-- Actions -->
             <div class="action-buttons">
-                <button id="btn-share" class="btn-action" data-i18n="result.shareBtn">📤 결과 공유하기</button>
-                <button id="btn-save-image" class="btn-action" data-i18n="result.saveImageBtn">📸 결과 이미지 저장</button>
+                <button id="btn-share" class="btn-action" data-i18n="result.shareBtn">📤 Share Result</button>
+                <button id="btn-save-image" class="btn-action" data-i18n="result.saveImageBtn">📸 Save Result Card</button>
                 <button id="storyCardBtn" class="btn-action" data-story-tool="kpop-position" type="button" style="min-height:44px">1080×1920 Story Card (PNG)</button>
-                <button id="btn-retry" class="btn-action" data-i18n="result.retryBtn">🔄 다시 테스트하기</button>
+                <button id="btn-retry" class="btn-action" data-i18n="result.retryBtn">🔄 Try Again</button>
             </div>
 
             <div class="share-cta-section">
-                <p class="compare-invite" data-i18n="share.compareWith"></p>
+                <p class="compare-invite" data-i18n="share.compareWith">🤝 Compare results with friends</p>
             </div>
 
             <!-- Related Tests -->
             <div class="related-tests">
-                <h3 class="related-tests-title" data-i18n="result.relatedTests">🧪 이런 테스트도 해보세요</h3>
+                <h3 class="related-tests-title" data-i18n="result.relatedTests">🧪 Recommended Quizzes</h3>
                 <div class="related-tests-grid">
                     <a href="/portal/tools/kpop-role-roster.html" class="related-test-card" data-preserve-lang style="--card-color:#ec4899">
                         <span class="related-test-icon">📋</span>
-                        <span class="related-test-name" data-i18n="relatedTests.roleRoster">K-pop 그룹 로스터 기획기</span>
+                        <span class="related-test-name" data-i18n="relatedTests.roleRoster">K-pop Role Roster Planner</span>
                     </a>
                     <a href="/stress-check/?start=1" class="related-test-card" data-preserve-lang style="--card-color:#ef4444">
                         <span class="related-test-icon">🧱</span>
-                        <span class="related-test-name" data-i18n="relatedTests.stressCheck">스트레스 체크</span>
+                        <span class="related-test-name" data-i18n="relatedTests.stressCheck">Stress Check</span>
                     </a>
                     <a href="/attachment-style/?start=1" class="related-test-card" data-preserve-lang style="--card-color:#ff6b9d">
                         <span class="related-test-icon">💞</span>
-                        <span class="related-test-name" data-i18n="relatedTests.attachmentStyle">애착유형 테스트</span>
+                        <span class="related-test-name" data-i18n="relatedTests.attachmentStyle">Attachment Style</span>
                     </a>
                     <a href="/future-self/?start=1" class="related-test-card" data-preserve-lang style="--card-color:#0ea5e9">
                         <span class="related-test-icon">🔮</span>
-                        <span class="related-test-name" data-i18n="relatedTests.futureSelf">미래의 나</span>
+                        <span class="related-test-name" data-i18n="relatedTests.futureSelf">Future Self</span>
                     </a>
                 </div>
             </div>
@@ -377,25 +366,25 @@
     <div class="overlay hidden" id="share-modal" aria-hidden="true">
         <div class="share-modal-content" role="dialog" aria-modal="true" aria-labelledby="share-modal-title">
             <button class="share-modal-close" id="share-close" type="button" data-i18n-aria-label="share.shareClose" aria-label="Close share dialog"><span aria-hidden="true">&times;</span></button>
-            <h2 class="share-modal-title" id="share-modal-title" data-i18n="share.title"></h2>
-            <p class="share-modal-subtitle" data-i18n="share.subtitle"></p>
+            <h2 class="share-modal-title" id="share-modal-title" data-i18n="share.title">Share Your Result</h2>
+            <p class="share-modal-subtitle" data-i18n="share.subtitle">Compare your K-POP position with friends 🎤</p>
 
             <div class="share-buttons">
                 <button class="share-btn share-twitter" id="share-twitter" type="button">
                     <span class="share-icon">𝕏</span>
-                    <span class="share-label" data-i18n="share.twitter"></span>
+                    <span class="share-label" data-i18n="share.twitter">𝕏 / Twitter</span>
                 </button>
                 <button class="share-btn share-facebook" id="share-facebook" type="button">
                     <span class="share-icon">f</span>
-                    <span class="share-label" data-i18n="share.facebook"></span>
+                    <span class="share-label" data-i18n="share.facebook">Facebook</span>
                 </button>
                 <button class="share-btn share-kakaotalk" id="share-kakaotalk" type="button">
                     <span class="share-icon">💬</span>
-                    <span class="share-label" data-i18n="share.copyForKakao"></span>
+                    <span class="share-label" data-i18n="share.copyForKakao">Copy for KakaoTalk</span>
                 </button>
                 <button class="share-btn share-copy" id="share-copy" type="button">
                     <span class="share-icon">🔗</span>
-                    <span class="share-label" data-i18n="share.copyLink"></span>
+                    <span class="share-label" data-i18n="share.copyLink">Copy Link</span>
                 </button>
             </div>
 
@@ -403,7 +392,7 @@
                 <span class="share-divider-text" data-i18n="share.or">or</span>
             </div>
 
-            <button class="share-btn-native" id="share-native" type="button" data-i18n="share.nativeShare"></button>
+            <button class="share-btn-native" id="share-native" type="button" data-i18n="share.nativeShare">📤 Share from this device</button>
             <p id="share-feedback" class="share-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
         </div>
     </div>
@@ -415,13 +404,13 @@
     <section class="about-section collapsible-section" id="about-section">
       <!-- Method & Boundaries -->
       <details class="about-details" open>
-        <summary data-i18n="about.toggle">About the K-POP Position Test</summary>
+        <summary data-i18n="about.toggle">About the K-POP Role Quiz</summary>
         <div class="about-content">
-          <h2 data-i18n="about.heading1">How this playful quiz works</h2>
-          <p data-i18n="about.text1">Each of the 12 answers adds points to seven K-POP-inspired role labels. The result shows the label with the highest total and a relative score spectrum for this attempt.</p>
-          <p data-i18n="about.tieRule">If labels tie, a deterministic hash of this attempt's answer sequence chooses among only the tied labels. Repeating the same answers gives the same result, and the first label is not automatically favored.</p>
-          <h2 data-i18n="about.heading2">What this result does not mean</h2>
-          <p data-i18n="about.text2">Role labels vary across groups and eras. This game does not test singing, dancing, appearance, age, personality, or professional potential. Results are not official member positions and DopaBrain is not affiliated with any artist or agency.</p>
+          <h2 data-i18n="about.heading1">How this quiz works</h2>
+          <p data-i18n="about.text1">Each of the 12 scenarios adds weighted points toward seven archetypal K-POP positions: Vocal, Leader, Rapper, Dancer, Visual, Maknae, and All-Rounder.</p>
+          <p data-i18n="about.tieRule">Ties are resolved deterministically using an answer sequence hash to avoid favoring early options.</p>
+          <h2 data-i18n="about.heading2">What this result means</h2>
+          <p data-i18n="about.text2">Real K-POP group dynamics evolve across generations. This game is an entertaining reflection designed to celebrate group teamwork and individuality.</p>
         </div>
       </details>
 
