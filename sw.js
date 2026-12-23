@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kpop-position-v11-persona-theme';
+const CACHE_NAME = 'kpop-position-v12-persona-theme';
 const ASSETS = [
     './',
     './index.html',
