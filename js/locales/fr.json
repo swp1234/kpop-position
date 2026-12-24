@@ -14,7 +14,7 @@
     "intro": "Quiz de divertissement · ni audition ni évaluation officielle du talent.",
     "result": "Ce résultat reflète vos 12 réponses de cette session. Ce n’est ni une position officielle ni un test de talent.",
     "spectrum": "Les barres montrent la répartition de vos 12 réponses, pas une comparaison avec la population.",
-    "tieRule": "En cas d’égalité, vos propres réponses décident de l’ordre, sans favoriser une position."
+    "tieRule": "Si la première place est partagée, les deux positions s’affichent. À trois ou plus, la combinaison de vos réponses en choisit deux."
   },
   "intro": {
     "title": "Test de Rôle K-POP",
@@ -47,7 +47,7 @@
     "toggle": "À propos du quiz des rôles K-POP",
     "heading1": "Comment fonctionne le quiz",
     "text1": "Chacune des 12 situations ajoute des points à sept positions : chant, leader, rap, danse, visual, maknae et all-rounder.",
-    "tieRule": "Les égalités sont départagées à partir de vos réponses, pour ne pas favoriser les premières options.",
+    "tieRule": "Chaque réponse donne 3 points à une position et 1 point à une position voisine. Si la première place est partagée, les deux positions s’affichent. À trois ou plus, la combinaison de vos réponses en choisit deux.",
     "heading2": "Ce que signifie le résultat",
     "text2": "Les rôles réels varient selon les groupes et les générations. Ce jeu est simplement une façon amusante de réfléchir au travail d’équipe et à votre style."
   },
@@ -269,5 +269,175 @@
         "line": "Découvrez votre futur moi"
       }
     }
+  },
+  "reading": {
+    "co": "Annonce des débuts : première place partagée",
+    "joint": "Deux positions ont exactement le même score. Pour cette annonce, les deux noms sont donc lus ensemble.",
+    "close": "La première et la deuxième place se tiennent à 3 points ou moins. Une seule réponse différente aurait pu inverser l’ordre.",
+    "clear": "La première place a au moins 4 points d’avance sur la deuxième. Cette fois, vos réponses allaient assez clairement dans un sens.",
+    "tally": "Réponses sur 12 en faveur de cette position",
+    "sheet": "Fiche d’évaluation",
+    "why": "Les réponses à l’origine de ce résultat",
+    "odd": "La réponse cochée dans une autre case",
+    "oddLead": "Celle-ci ne menait ni à votre première ni à votre deuxième position.",
+    "oddNone": "Aucune réponse n’est tombée dans une autre case. Les 12 menaient aux deux positions ci-dessus.",
+    "memo": "Notes pour le groupe de débuts",
+    "good": "Demandez ce moment",
+    "clash": "Là où ça peut coincer",
+    "today": "À essayer aujourd’hui en salle de répétition",
+    "points": "Chaque réponse donne 3 points à une position et 1 point à une position voisine.",
+    "lead": [
+      "Les réponses autour du chant et des émotions sont arrivées en tête.",
+      "Les réponses qui rassemblent et donnent un cap sont arrivées en tête.",
+      "Les réponses qui montrent vos idées et vos goûts sont arrivées en tête.",
+      "Les réponses qui mettent le corps en mouvement sont arrivées en tête.",
+      "Les réponses où vous choisissez votre image avec soin sont arrivées en tête.",
+      "Les réponses où l’on rit, où l’on s’appuie sur les autres, sans poser, sont arrivées en tête.",
+      "Les réponses où vous allez là où il manque quelqu’un sont arrivées en tête."
+    ],
+    "pair": [
+      "Vous dirigez en chantant : en plein refrain, si quelqu’un perd le rythme, vous l’aidez d’un regard.",
+      "Vous ouvrez avec la mélodie et finissez votre idée en rap. Une seule chanson contient vos deux voix.",
+      "Même à bout de souffle dans la chorégraphie, vous ne voulez pas lâcher la dernière note. Il vous faut les deux.",
+      "La voix porte l’émotion, le visage la prolonge. Le gros plan final vous va bien.",
+      "Sur scène, vous chantez à fond ; en coulisses, vous demandez aussitôt : « C’était bien ? »",
+      "Vous chantez votre partie en profondeur et apprenez celle des autres en secret, au cas où.",
+      "Vous parlez sans détour et vous apportez une conclusion. Avec vous, les réunions raccourcissent.",
+      "Quand expliquer ne suffit plus, vous passez devant et vous montrez le pas.",
+      "Vous veillez à ce que fait le groupe et à l’image qu’il donne. La réunion de concept a besoin de vous.",
+      "Le planning et la pause goûter comptent autant pour vous. Vous guidez sans faire peur à personne.",
+      "Vous répartissez les tâches, puis vous prenez sans bruit celle dont personne n’a voulu.",
+      "Vos mots ont du rythme, vos gestes aussi. Dès qu’un beat démarre, rester immobile devient difficile.",
+      "Une phrase et une tenue suffisent à montrer le même goût. Votre concept est trouvé.",
+      "Vous lâchez un couplet féroce puis vous éclatez de rire. Ce contraste fait votre charme.",
+      "Vous gardez votre couleur et vous savez pourtant poser quatre mesures sur presque tout.",
+      "Vous pensez à l’arrêt autant qu’au pas. Votre caméra solo mériterait le détour.",
+      "Quand la répétition s’étire, vous ramenez l’énergie avec une blague et vous repartez.",
+      "Votre corps apprend d’abord et, dès qu’un trou s’ouvre dans la formation, vous y êtes.",
+      "Vous choisissez l’angle avec sérieux, puis vous faites une grimace. Vos photos de coulisses gagnent.",
+      "Du concept frais au concept sombre, vous changez de tenue et d’expression en un instant.",
+      "Vous demandez tout de suite, vous réutilisez tout de suite, et vous jetez un œil à chaque partie."
+    ],
+    "pick": [
+      [
+        "Vous avez pris le passage que beaucoup préfèrent laisser aux autres. Vous semblez attendre le moment où votre voix ressort.",
+        "Vous avez pensé au tour de chacun avant le vôtre. Même au karaoké, vous finissez par animer la soirée.",
+        "Vous avez cherché l’endroit où les mots claquent. C’est court, et vous vouliez que ça vous ressemble.",
+        "La chanson a démarré et écouter ne suffisait pas. Pour vous, s’amuser compte autant que réussir."
+      ],
+      [
+        "Vous avez choisi le moment où l’on se tient devant tout le monde. Avec ou sans trac, la place du micro vous attire.",
+        "Vous avez vérifié que le groupe allait dans le même sens avant de regarder votre part. Le jour de la générale, la liste est dans vos mains.",
+        "Pour vous, l’apparence fait partie du travail. C’est ainsi que naît la première impression d’un groupe.",
+        "Vous n’avez pas figé votre tâche : vous avez cherché le vide. Si la formation change, vous trouvez vite votre place."
+      ],
+      [
+        "Vous choisissez ce que l’on garde de votre journée. L’image que vous donnez, vous aimez en décider.",
+        "Vous vous présentez par des chansons et des mots plus que par votre visage. Vos goûts vous servent de profil.",
+        "Vous montrez les moments simples et mignons, pas seulement les plus beaux. Cette réponse ne cherche pas à impressionner.",
+        "L’échange vous importe plus que la publication. Même dans les commentaires, vous prenez soin des gens."
+      ],
+      [
+        "Au milieu du spectacle, vous avez cherché l’émotion d’une voix. C’est peut-être ce que vous aimeriez offrir au public.",
+        "Vous avez regardé le centre, à l’instant où tout le monde tombe juste. Le rythme et la force qui s’accordent vous font vibrer.",
+        "Vous avez remarqué la personne qui relie les parties, pas celle qui brille par un seul talent. Savoir tout faire vous paraît classe.",
+        "Vous avez remarqué le visage qu’on retient en une seconde. Vous lisez vite une expression ou une ambiance."
+      ],
+      [
+        "Même dans la pagaille, vous avez d’abord mis de l’ordre. Quand le groupe bloque, vous nommez l’étape suivante.",
+        "Vous n’avez pas tourné autour du pot pour ménager l’ambiance. Ce que vous pensez et ce que vous dites restent proches.",
+        "Vous avez levé la main au lieu de tenir sans rien dire. Vous savez dire « aide-moi ».",
+        "Vous n’avez pas insisté sur une seule solution : vous avez changé de place. Vous changez de rôle selon la scène."
+      ],
+      [
+        "Vous ne vous laissez pas simplement photographier : vous cherchez le cadre qui vous plaît. Même une seule image mérite votre soin.",
+        "Vous avez préféré avoir l’air heureux plutôt qu’imposant. Plaisanter vous détend devant l’objectif.",
+        "Rester immobile vous semblait dommage. Même sur une photo, vous laissez du mouvement.",
+        "Vous avez préféré une ambiance à un sourire. Vous voulez qu’une émotion tienne en une image."
+      ],
+      [
+        "Vous avez choisi des chansons où la voix s’installe doucement. L’émotion est la première chose que vous entendez.",
+        "Vous avez choisi un beat fort et des mots nets. La musique qui a quelque chose à dire vous attire.",
+        "Vous avez choisi des morceaux qui vous font bouger, au sens propre. Vos pieds savent en premier si un titre est bon.",
+        "Vous ne vous êtes pas fixé un genre. Quelle que soit la chanson, vous lui trouveriez une qualité."
+      ],
+      [
+        "Vos amis pensent à ce surnom quand il leur faut un appui. Dans le groupe de discussion, vous écrivez « bon, 19 h alors ».",
+        "Vos amis pensent à ce surnom au moment de choisir une tenue. Ils demandent peut-être parce qu’ils se fient à votre œil.",
+        "Vos amis pensent à ce surnom quand ils ont envie de chouchouter quelqu’un. Vous allégez un peu les moments lourds.",
+        "Vos amis pensent à ce surnom quand ils veulent un autre avis. Vos critères passent avant la mode."
+      ],
+      [
+        "Vous avez choisi de transformer un ressenti en mots que l’on entend. Une bonne raison de vous confier le micro.",
+        "Vous avez choisi un corps qui tient et qui mémorise. Cette réponse brille le jour où l’on refait dix fois le même pas.",
+        "Vous avez préféré faire avancer tout le monde plutôt que réussir en solo. C’est précieux dans une salle divisée.",
+        "Vous avez préféré votre vitesse d’apprentissage à vos acquis. Un changement de partie soudain vous ferait moins peur."
+      ],
+      [
+        "Un jour difficile, vous avez cherché quelqu’un au lieu de fermer la porte. Pour vous, s’appuyer sur les autres, c’est aussi l’esprit d’équipe.",
+        "Vous n’avez pas ravalé ce qui pesait : vous l’avez chanté. Le chant vous sert de répétition et de pause.",
+        "Vous avez dénoué tout ça phrase par phrase. L’une de ces notes deviendra peut-être le premier vers d’une chanson.",
+        "Vous avez bougé au lieu de ressasser. Après l’effort, parler devient plus facile."
+      ],
+      [
+        "Vous avez choisi une allure où la mode et l’accord fonctionnent. S’habiller est votre première scène de la journée.",
+        "Vous avez préféré l’attitude à la tenue bien sage. Vos vêtements parlent comme vous.",
+        "Vous avez préféré le gai et le confortable au très habillé. Vous voulez peut-être qu’on vous aborde facilement.",
+        "Vous avez préféré ce qui convient au moment à un style fixe. Si le concept change, vous vous y ferez vite."
+      ],
+      [
+        "Vous avez imaginé la scène devant une équipe, pas en solo avec un trophée. Une place à responsabilités ne vous fait pas fuir.",
+        "Vous avez préféré creuser une seule chose plutôt qu’en essayer beaucoup. Une note aiguë pourrait vous occuper des mois.",
+        "Vous avez préféré une vie en mouvement à une place fixe. Même dans une ville inconnue, vous trouveriez une scène.",
+        "Vous avez choisi un avenir qui ne tient pas dans un seul titre. Avoir beaucoup d’envies ne vous oblige pas à en rayer."
+      ]
+    ],
+    "goodTeam": [
+      "Vous dites vous proposer pour la présentation : avancez quand le début donne le trac, comme au premier salut d’un showcase.",
+      "Vous dites coordonner le groupe : menez la réunion le jour où personne ne s’accorde sur les parties.",
+      "Vous dites créer un support soigné : parlez en premier le jour où l’on choisit les photos de l’album.",
+      "Vous dites faire ce qui manque : prenez la place le jour où quelqu’un est absent et où la formation change."
+    ],
+    "goodSkill": [
+      "Vous croyez aussi en votre façon de vous exprimer : les derniers mots aux fans vous vont bien.",
+      "Vous croyez aussi en votre endurance : compter les temps au dernier passage, quand tout le monde fatigue, vous va bien.",
+      "Vous croyez aussi en votre force de conviction : aller demander une heure de salle en plus vous va bien.",
+      "Vous apprenez aussi vite : assimiler un changement du jour même et le montrer à côté vous va bien."
+    ],
+    "clashHard": [
+      "Vous allez droit à la solution : quelqu’un qui a encore de la peine peut trouver que la discussion s’est arrêtée trop tôt.",
+      "Vous dites tout de suite ce que vous pensez : après une répétition épuisante, un conseil peut s’entendre comme un reproche.",
+      "Vous demandez de l’aide assez tôt : avec quelqu’un qui règle tout en solo, le bon moment pour en parler peut différer.",
+      "Vous changez de rôle en chemin : quelqu’un qui aime fixer les tâches d’avance peut s’y perdre."
+    ],
+    "clashStress": [
+      "Si, un jour difficile, vous cherchez une présence et que l’autre veut du calme, fixez une durée : « Tu restes dix minutes avec moi ? »",
+      "Si, un jour difficile, vous chantez pour vous soulager, vérifiez que personne ne se repose et cherchez une salle vide.",
+      "Si, un jour difficile, vous vous taisez pour écrire, on peut croire à de la colère. Laissez d’abord un mot : « Je mets ça au clair et j’en parle. »",
+      "Si, un jour difficile, vous avez besoin de bouger, les autres sont peut-être à bout. Avant « Encore une fois ! », demandez s’ils veulent une pause."
+    ],
+    "todo": [
+      "Chantez une ligne d’un refrain que vous aimez, puis demandez quel mot est le mieux passé.",
+      "Prenez quatre vers : chantez-les une fois, dites-les une fois. Marquez celui qui vous ressemble le plus.",
+      "Marquez le pas sur place en chantant un refrain. L’endroit où le souffle lâche est le prochain à travailler.",
+      "Chantez une phrase devant le miroir et gardez l’expression finale trois secondes.",
+      "Enregistrez une phrase chantée, envoyez-la à une personne de confiance et demandez une seule chose qui lui a plu.",
+      "Laissez la mélodie habituelle et suivez la seconde voix ou les chœurs le temps d’une ligne.",
+      "Réduisez à trois phrases ce que vous devez dire aujourd’hui, puis dites-les telles quelles à une personne.",
+      "Choisissez quatre pas faciles et apprenez-les à quelqu’un en les montrant, sans un mot.",
+      "Définissez le concept de votre groupe avec une couleur, un vêtement et un mot, puis montrez-le à quelqu’un.",
+      "La prochaine fois que vous organisez quelque chose entre amis, commencez par « On grignote quoi ? »",
+      "Sur trois tâches du jour, confiez-en une à quelqu’un. C’est un exercice pour ne pas combler tous les vides.",
+      "Lancez un beat : 30 secondes avec les mots seulement, 30 secondes avec le corps seulement.",
+      "Écrivez un vers qui vous présente, puis choisissez un vêtement qui va avec.",
+      "Dites bonjour en rap avec votre air le plus féroce. Si vous éclatez de rire, le spectacle s’arrête là.",
+      "Prenez une chanson d’un genre que vous n’écoutez jamais et posez-y quatre mesures à vous.",
+      "Filmez un pas et choisissez trois images figées. L’arrêt que vous préférez est votre pas signature.",
+      "Glissez exprès un geste drôle dans une chanson que vous aimez et dansez-la jusqu’au bout.",
+      "Prenez huit temps d’une danse que vous connaissez et inversez la gauche et la droite.",
+      "Prenez une photo de votre visage le plus classe et une du plus drôle, et gardez aussi la drôle.",
+      "Choisissez un vêtement et portez-le de deux façons : au quotidien et sur scène.",
+      "Choisissez une chose que vous n’avez jamais faite et demandez à quelqu’un de doué : « Comment on fait ? »"
+    ]
   }
 }

@@ -14,7 +14,7 @@
     "intro": "Kuis hiburan · bukan audisi atau penilaian bakat resmi.",
     "result": "Hasil ini mencerminkan 12 jawabanmu di sesi ini. Ini bukan posisi resmi atau tes bakat.",
     "spectrum": "Batang ini menunjukkan sebaran 12 jawabanmu, bukan persentil masyarakat.",
-    "tieRule": "Jika seri, urutan ditentukan dari jawabanmu sendiri tanpa memihak posisi mana pun."
+    "tieRule": "Kalau posisi pertama seri, keduanya ditampilkan. Kalau tiga atau lebih seri, kombinasi jawabanmu yang memilih dua di antaranya."
   },
   "intro": {
     "title": "Tes Peran K-POP",
@@ -47,7 +47,7 @@
     "toggle": "Tentang Kuis Peran K-POP",
     "heading1": "Cara kerja kuis",
     "text1": "Setiap jawaban dari 12 situasi menambah poin ke tujuh posisi: vokalis, leader, rapper, dancer, visual, maknae, dan all-rounder.",
-    "tieRule": "Skor seri diputuskan dari jawabanmu agar pilihan awal tidak diuntungkan.",
+    "tieRule": "Setiap jawaban memberi 3 poin ke satu posisi dan 1 poin ke posisi yang berdekatan. Kalau posisi pertama seri, keduanya ditampilkan. Kalau tiga atau lebih seri, kombinasi jawabanmu yang memilih dua di antaranya.",
     "heading2": "Arti hasil ini",
     "text2": "Peran nyata berbeda di tiap grup dan generasi. Permainan ini hanya cara seru untuk memikirkan kerja tim dan gayamu."
   },
@@ -269,5 +269,175 @@
         "line": "Temukan diri masa depan Anda"
       }
     }
+  },
+  "reading": {
+    "co": "Pengumuman debut: juara satu bersama",
+    "joint": "Dua posisi mendapat skor yang sama persis, jadi di pengumuman debut ini kedua nama dibacakan bersamaan.",
+    "close": "Selisih posisi pertama dan kedua paling banyak 3 poin. Satu jawaban berbeda saja bisa menukar urutannya.",
+    "clear": "Posisi pertama unggul sedikitnya 4 poin dari yang kedua. Kali ini arah jawabanmu cukup jelas.",
+    "tally": "Dari 12 jawaban, yang menunjuk ke posisi ini",
+    "sheet": "Lembar penilaian trainee",
+    "why": "Jawaban di balik hasil ini",
+    "odd": "Jawaban yang masuk kotak lain",
+    "oddLead": "Jawaban ini tidak menunjuk ke posisi pertama maupun keduamu.",
+    "oddNone": "Tidak ada jawaban yang masuk kotak lain. Semua 12 jawaban menunjuk ke dua posisi di atas.",
+    "memo": "Catatan susunan debut",
+    "good": "Ambil momen ini",
+    "clash": "Di sini bisa terjadi gesekan",
+    "today": "Coba hari ini di ruang latihan",
+    "points": "Setiap jawaban memberi 3 poin ke satu posisi dan 1 poin ke posisi yang berdekatan.",
+    "lead": [
+      "Jawaban tentang bernyanyi dan mengungkapkan perasaan ada paling depan.",
+      "Jawaban tentang mengumpulkan orang dan menentukan arah ada paling depan.",
+      "Jawaban yang memperlihatkan pendapat dan seleramu ada paling depan.",
+      "Jawaban yang membuat tubuh bergerak ada paling depan.",
+      "Jawaban tentang memilih penampilan dengan teliti ada paling depan.",
+      "Jawaban tentang tertawa, bersandar pada orang lain, dan tampil santai ada paling depan.",
+      "Jawaban tentang mengisi tempat yang dibutuhkan ada paling depan."
+    ],
+    "pair": [
+      "Kamu mirip ketua kelas yang bernyanyi: di tengah reff pun, kamu memberi kode mata saat ada yang keluar tempo.",
+      "Kamu membuka hati lewat melodi, lalu menuntaskan maksudmu lewat rap. Satu lagu memuat dua suaramu.",
+      "Walau napas habis karena koreografi, kamu enggan melepas nada terakhir. Kamu mau dua-duanya.",
+      "Suaramu membawa perasaan dan ekspresimu menahannya. Sorotan penutup cocok untukmu.",
+      "Di panggung kamu bernyanyi habis-habisan, begitu turun langsung bertanya, “Aku tadi bagus, kan?”",
+      "Kamu mendalami bagianmu dan diam-diam menghafal bagian orang lain, untuk jaga-jaga.",
+      "Kamu bicara tanpa berputar-putar dan langsung membawa kesimpulan. Rapat jadi lebih singkat.",
+      "Saat penjelasan tidak cukup, kamu maju ke depan dan memperagakan gerakannya.",
+      "Kamu mengurus apa yang dikerjakan tim sekaligus bagaimana tim terlihat. Rapat konsep butuh kamu.",
+      "Jadwal latihan dan jam camilan sama seriusnya bagimu. Kamu memimpin tanpa membuat orang takut.",
+      "Kamu membagi tugas, lalu diam-diam mengambil satu yang tidak dipilih siapa pun.",
+      "Cara bicaramu berirama, gerakmu juga. Begitu beat menyala, kamu susah diam.",
+      "Satu baris lirik dan satu pakaian sudah memperlihatkan selera yang sama. Konsepmu jelas.",
+      "Kamu melontarkan rap garang, lalu langsung tertawa. Kejutan itulah daya tarikmu.",
+      "Kamu menjaga warnamu sendiri, tetapi tetap bisa menaruh empat bar di hampir semua lagu.",
+      "Kamu memikirkan saat berhenti sama seperti saat bergerak. Fancam-mu layak ditunggu.",
+      "Saat latihan terasa panjang, kamu mengembalikan tenaga dengan candaan lalu melompat lagi.",
+      "Tubuhmu belajar lebih dulu, dan begitu ada celah di formasi, kamu sudah berdiri di sana.",
+      "Kamu serius memilih sudut foto, lalu memasang wajah konyol. Foto di balik layarmu lebih seru.",
+      "Dari konsep segar ke konsep gelap, kamu cepat mengganti baju dan ekspresi.",
+      "Kamu langsung bertanya, langsung memakai yang dipelajari, dan mengintip semua bagian."
+    ],
+    "pick": [
+      [
+        "Kamu mengambil bagian yang biasanya dihindari orang. Sepertinya kamu menunggu saat suaramu terdengar jelas.",
+        "Kamu memikirkan giliran semua orang sebelum giliranmu. Di karaoke pun, kamu duduk di kursi pembawa acara.",
+        "Kamu mencari bagian yang kata-katanya paling terasa. Waktunya singkat, dan kamu ingin itu terdengar seperti dirimu.",
+        "Begitu lagu mulai, mendengar saja tidak cukup. Bagimu, bersenang-senang sama pentingnya dengan tampil bagus."
+      ],
+      [
+        "Kamu memilih saat berdiri di depan semua orang. Gugup atau tidak, tempat bermikrofon menarikmu.",
+        "Kamu memastikan semua orang searah sebelum melihat bagianmu. Pada hari gladi, daftar ceknya ada di tanganmu.",
+        "Bagimu, tampilan juga bagian dari pekerjaan. Dari sinilah kesan pertama sebuah tim terbentuk.",
+        "Kamu tidak mengunci tugasmu, tetapi mencari yang kosong. Saat formasi berubah, kamu cepat menemukan tempat."
+      ],
+      [
+        "Kamu sendiri yang memilih wajah hari ini untuk disimpan. Cara orang melihatmu pun ingin kamu tentukan.",
+        "Kamu mengenalkan diri lewat lagu dan tulisan, lebih dari lewat wajah. Seleramu adalah profilmu.",
+        "Kamu memperlihatkan momen santai dan lucu, bukan hanya yang keren. Jawaban ini tidak memaksa terlihat hebat.",
+        "Kamu lebih peduli pada obrolannya daripada unggahannya. Di kolom komentar pun, kamu memperhatikan orang."
+      ],
+      [
+        "Di tengah pertunjukan yang meriah, kamu mencari perasaan dalam suara. Mungkin itu juga yang ingin kamu berikan kepada penonton.",
+        "Kamu melihat pusat dari momen saat semua gerakan jatuh bersamaan. Tempo dan tenaga yang pas membuatmu bersemangat.",
+        "Kamu memperhatikan orang yang menyambung semua bagian, bukan yang menonjol di satu hal. Serbabisa terlihat keren di matamu.",
+        "Kamu memperhatikan wajah yang teringat walau muncul sedetik. Kamu cepat membaca ekspresi dan suasana."
+      ],
+      [
+        "Saat keadaan kacau pun, kamu menyusun urutannya dulu. Ketika tim berhenti, kamu menyebut langkah berikutnya.",
+        "Kamu tidak berputar-putar demi menjaga suasana. Isi hati dan ucapanmu berdekatan.",
+        "Kamu mengangkat tangan, tidak menahannya sendirian. Kamu bisa mengucapkan “tolong bantu aku”.",
+        "Kamu tidak bertahan pada satu cara, tetapi memindahkan posisimu. Kamu berganti peran sesuai keadaan."
+      ],
+      [
+        "Kamu tidak sekadar difoto, kamu mencari gambar yang kamu suka. Satu jepretan pun kamu kerjakan sungguh-sungguh.",
+        "Kamu memilih terlihat senang daripada terlihat gagah. Bercanda adalah caramu santai di depan kamera.",
+        "Berdiri diam sepertinya terasa sayang. Di foto pun, kamu meninggalkan kesan gerak.",
+        "Kamu memilih foto yang menyimpan suasana, bukan senyum. Kamu ingin satu perasaan muat dalam satu gambar."
+      ],
+      [
+        "Kamu memilih lagu yang suaranya meresap pelan-pelan. Yang pertama kamu dengar adalah perasaannya.",
+        "Kamu memilih beat kuat dengan kata-kata yang jelas. Musik yang tahu apa yang mau dikatakan menarikmu.",
+        "Kamu memilih lagu yang benar-benar membuatmu bergerak. Kakimu yang pertama tahu apakah sebuah lagu enak.",
+        "Kamu tidak menetap di satu genre. Diberi lagu apa pun, kamu mungkin menemukan satu hal yang bagus."
+      ],
+      [
+        "Teman mengingat julukan ini saat butuh sandaran. Di grup chat, kamulah yang menulis “oke, jam tujuh ya”.",
+        "Teman mengingat julukan ini saat memilih baju. Mungkin mereka bertanya karena percaya pada matamu.",
+        "Teman mengingat julukan ini saat ingin memanjakan seseorang. Kamu membuat suasana berat sedikit lebih ringan.",
+        "Teman mengingat julukan ini saat ingin mendengar pendapat lain. Ukuranmu sendiri datang sebelum tren."
+      ],
+      [
+        "Kamu memilih kemampuan mengubah rasa menjadi kata yang terdengar orang lain. Itu alasan bagus untuk memberimu mikrofon.",
+        "Kamu memilih tubuh yang kuat dan mudah mengingat. Jawaban ini bersinar pada hari satu gerakan diulang sepuluh kali.",
+        "Kamu memilih menggerakkan semua orang daripada hebat sendirian. Ini paling berguna di ruangan yang berbeda pendapat.",
+        "Kamu memilih cepatnya belajar daripada yang sudah dikuasai. Pergantian bagian mendadak tidak terlalu mengagetkanmu."
+      ],
+      [
+        "Pada hari yang berat, kamu mendekat ke orang, bukan menutup pintu. Bagimu, bersandar juga bagian dari kerja tim.",
+        "Kamu tidak menahan yang berat, tetapi mengeluarkannya lewat suara. Bernyanyi adalah latihan sekaligus istirahatmu.",
+        "Kamu mengurai perasaan menjadi kalimat. Salah satu catatan itu mungkin jadi baris pertama sebuah lagu.",
+        "Kamu bergerak dulu sebelum terus memikirkannya. Setelah berkeringat, bercerita jadi lebih mudah."
+      ],
+      [
+        "Kamu memilih gaya yang tren dan padu padannya sama-sama kena. Berpakaian adalah panggung pertamamu hari itu.",
+        "Kamu memilih baju yang punya sikap daripada yang rapi. Pakaianmu berbicara seperti kamu.",
+        "Kamu memilih yang cerah dan nyaman daripada yang serbaresmi. Mungkin kamu ingin terlihat mudah diajak bicara.",
+        "Kamu memilih yang cocok dengan acaranya daripada satu gaya tetap. Kalau konsep berubah, kamu cepat menyatu."
+      ],
+      [
+        "Kamu membayangkan diri di depan tim, bukan sendirian dengan piala. Kamu tidak lari dari kursi yang membawa tanggung jawab.",
+        "Kamu memilih mendalami satu hal daripada mencoba banyak hal. Satu nada tinggi bisa kamu latih berbulan-bulan.",
+        "Kamu memilih hidup yang berpindah-pindah daripada tempat tetap. Di kota asing pun, kamu akan menemukan panggung.",
+        "Kamu memilih masa depan yang tidak muat dalam satu jabatan. Banyak keinginan bukan alasan untuk mencoretnya."
+      ]
+    ],
+    "goodTeam": [
+      "Kamu bilang mau maju untuk presentasi, jadi majulah saat awal terasa mendebarkan, seperti salam pertama di showcase.",
+      "Kamu bilang mengoordinasi semua orang, jadi pimpinlah rapat pada hari pembagian bagian lagu diperdebatkan.",
+      "Kamu bilang membuat materi yang indah, jadi bicaralah lebih dulu pada hari foto album dipilih.",
+      "Kamu bilang mengerjakan apa pun yang kurang, jadi masuklah pada hari ada yang absen dan formasi berubah."
+    ],
+    "goodSkill": [
+      "Kamu juga yakin pada caramu mengungkapkan perasaan, jadi kata penutup untuk penggemar cocok untukmu.",
+      "Kamu juga yakin pada staminamu, jadi menghitung ketukan di putaran terakhir saat semua lelah cocok untukmu.",
+      "Kamu juga yakin bisa meyakinkan orang, jadi meminta tambahan satu jam di ruang latihan cocok untukmu.",
+      "Kamu juga cepat belajar, jadi menguasai perubahan koreografi di hari itu dan mengajari orang di sebelah cocok untukmu."
+    ],
+    "clashHard": [
+      "Kamu langsung mencari jalan keluar. Anggota yang masih sedih bisa merasa obrolannya selesai terlalu cepat.",
+      "Kamu langsung mengatakan pendapatmu. Anggota yang lelah sehabis latihan bisa mendengar saran sebagai kritik.",
+      "Kamu cepat meminta bantuan. Dengan anggota yang suka menyelesaikan sendiri, waktu untuk bicara bisa tidak cocok.",
+      "Kamu berganti peran sambil jalan. Anggota yang ingin tugas ditetapkan dari awal bisa bingung."
+    ],
+    "clashStress": [
+      "Saat hari berat kamu ingin ditemani tetapi orang lain butuh tenang, sebutkan waktunya: “Temani aku sepuluh menit, ya?”",
+      "Saat hari berat kamu melepasnya dengan bernyanyi, lihat dulu apakah ada yang ingin istirahat, lalu cari ruang kosong.",
+      "Saat hari berat kamu diam untuk menulis, orang bisa mengira kamu marah. Tinggalkan satu kalimat: “Kurapikan dulu, nanti kuceritakan.”",
+      "Saat hari berat kamu ingin bergerak, yang lain mungkin sudah lelah. Sebelum bilang “sekali lagi!”, tanyakan apakah mereka mau istirahat."
+    ],
+    "todo": [
+      "Nyanyikan satu baris reff kesukaanmu, lalu tanya pendengarnya kata mana yang paling jelas.",
+      "Ambil empat baris lirik. Nyanyikan sekali, ucapkan sekali, lalu tandai baris yang paling terdengar seperti kamu.",
+      "Melangkah di tempat sambil menyanyikan reff. Bagian saat napasmu putus adalah latihan berikutnya.",
+      "Nyanyikan satu baris di depan cermin, lalu tahan ekspresi terakhirmu selama tiga detik.",
+      "Rekam satu baris lagu, kirim ke teman yang membuatmu nyaman, dan minta satu hal saja yang dia suka.",
+      "Tinggalkan melodi yang biasa, lalu ikuti suara dua atau vokal latar selama satu baris.",
+      "Ringkas hal yang perlu kamu katakan hari ini menjadi tiga kalimat, lalu sampaikan apa adanya kepada satu orang.",
+      "Pilih empat gerakan mudah dan ajarkan kepada seseorang hanya dengan memperagakan, tanpa bicara.",
+      "Tentukan konsep grupmu dengan satu warna, satu pakaian, dan satu kata, lalu tunjukkan kepada teman.",
+      "Lain kali saat membuat rencana dengan teman, mulai dengan “kita ngemil apa?”",
+      "Dari tiga tugas hari ini, minta orang lain mengerjakan satu. Ini latihan untuk tidak mengisi semua celah sendiri.",
+      "Putar sebuah beat: 30 detik hanya dengan kata, 30 detik hanya dengan tubuh.",
+      "Tulis satu baris lirik yang mengenalkan dirimu, lalu pilih satu pakaian yang cocok dengannya.",
+      "Ucapkan salam seperti rap dengan wajah paling garang. Kalau kamu tertawa, pertunjukannya selesai di situ.",
+      "Pilih satu lagu dari genre yang tidak pernah kamu dengar, lalu tambahkan empat bar lirikmu.",
+      "Rekam satu gerakan dan pilih tiga gambar diam. Pose berhenti yang paling kamu suka adalah gerakan khasmu.",
+      "Selipkan satu gerakan konyol dengan sengaja ke lagu favoritmu, lalu menarilah sampai selesai.",
+      "Ambil delapan ketukan dari tarian yang kamu hafal, lalu tukar kiri dan kanan.",
+      "Ambil satu foto wajah terkeren dan satu wajah terkonyol, lalu jangan hapus yang konyol.",
+      "Pilih satu pakaian dan kenakan dengan dua cara: untuk sehari-hari dan untuk panggung.",
+      "Pilih satu hal yang belum pernah kamu coba, lalu tanya orang yang mahir: “Ini caranya bagaimana?”"
+    ]
   }
 }

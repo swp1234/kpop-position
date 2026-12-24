@@ -13,11 +13,7 @@
     let friends = [];
     let locked = false;
     let entryMode = 'manual';
-    let orders = newOrders();
 
-    function newOrders() {
-        return QUIZ_SCORES.map(() => [0, 1, 2, 3].map(i => [Math.random(), i]).sort((a, b) => a[0] - b[0]).map(pair => pair[1]));
-    }
     // Every event is sent at most once per page load.
     function track(name, extra = {}) {
         if (sent.has(name) || typeof gtag !== 'function') return;
@@ -40,7 +36,6 @@
         entryMode = source;
         answers = [];
         friends = [];
-        orders = newOrders();
         if (source === 'auto_start') track('kpop_position_auto_start');
         track('test_start');
         openQuestion(0, true);
@@ -58,7 +53,7 @@
         $('progress-text').textContent = `${current + 1} / ${TOTAL}`;
         $('progress-fill').style.width = `${(current + 1) / TOTAL * 100}%`;
         $('q-text').textContent = item.q;
-        $('q-options').replaceChildren(...orders[current].map(option => {
+        $('q-options').replaceChildren(...OPTION_ORDER[current].map(option => {
             const button = document.createElement('button');
             button.type = 'button';
             button.className = 'option-btn';
@@ -87,15 +82,47 @@
         answers.forEach((option, q) => QUIZ_SCORES[q][option].forEach((value, i) => { sum[i] += value; }));
         return sum;
     }
-    // The highest total wins. A hash of the answers picks among exact ties, so the first label has no advantage.
-    function best() {
-        const sum = totals();
-        const top = Math.max(...sum);
-        const tied = sum.map((value, i) => value === top ? i : -1).filter(i => i >= 0);
-        const signature = answers.map((option, q) => QUIZ_SCORES[q][option].join(',')).join('|');
-        let hash = 2166136261;
-        for (let i = 0; i < signature.length; i++) hash = Math.imul(hash ^ signature.charCodeAt(i), 16777619) >>> 0;
-        return tied[hash % tied.length];
+    const pointed = (q, option) => QUIZ_SCORES[q][option].indexOf(3);
+    // Order of the seven roles: points, then number of answers, then a hash of the answers, so no role is favored.
+    function ranking() {
+        const count = ROLE_KEYS.map(() => 0);
+        answers.forEach((option, q) => { count[pointed(q, option)] += 1; });
+        const hash = role => [...answers, role].reduce((h, n) => {
+            const mixed = Math.imul(h ^ (n + 1), 16777619);
+            return (mixed ^ (mixed >>> 13)) >>> 0;
+        }, 2166136261);
+        return totals().map((points, i) => ({ role: i, points, count: count[i], hash: hash(i) }))
+            .sort((a, b) => b.points - a.points || b.count - a.count || a.hash - b.hash);
+    }
+    const best = () => ranking()[0].role;
+    // The two leading roles are always read together. The words do not depend on the order, the first line does.
+    function verdict() {
+        const [first, second] = ranking();
+        const gap = first.points - second.points;
+        const [a, b] = [first.role, second.role].sort((x, y) => x - y);
+        const pair = a * (13 - a) / 2 + b - a - 1;
+        return { first, second, pair, tie: gap === 0, clear: gap >= 4 };
+    }
+    function headline(result) {
+        const words = i18n.t('reading');
+        return [result.tie ? words.joint : words.lead[result.first.role], words.pair[result.pair]];
+    }
+    const titleRoles = result => result.tie ? [result.first.role, result.second.role] : [result.first.role];
+    // Two answers for the first role and one for the second, taking answers that also touch the other role first.
+    function evidence(result) {
+        const find = (mine, other, amount) => answers.map((option, q) => ({ q, option }))
+            .filter(item => pointed(item.q, item.option) === mine)
+            .sort((a, b) => QUIZ_SCORES[b.q][b.option][other] - QUIZ_SCORES[a.q][a.option][other] || a.q - b.q)
+            .slice(0, amount);
+        const { first, second } = result;
+        return [...find(first.role, second.role, 2), ...find(second.role, first.role, 1)];
+    }
+    // The answer that went furthest from the two leading roles: its role has the fewest points.
+    function oddAnswer(result) {
+        const order = ranking().map(item => item.role);
+        return answers.map((option, q) => ({ q, option, place: order.indexOf(pointed(q, option)) }))
+            .filter(item => item.place > 1)
+            .sort((a, b) => b.place - a.place || a.q - b.q)[0];
     }
     function openResult() {
         locked = false;
@@ -104,17 +131,51 @@
         track('kpop_position_result_view');
         $('result-title').focus({ preventScroll: true });
     }
+    function line(tag, text, className) {
+        const node = document.createElement(tag);
+        node.textContent = text;
+        if (className) node.className = className;
+        return node;
+    }
+    // One answer: which box it fell in, the question, the chosen words and what they may say.
+    function answerCard({ q, option }) {
+        const item = i18n.t('quiz')[q];
+        const card = document.createElement('div');
+        card.className = 'answer-card';
+        card.append(line('span', role(pointed(q, option)), 'answer-tag'), line('p', item.q, 'answer-q'), line('p', item.a[option], 'answer-a'), line('p', i18n.t('reading').pick[q][option]));
+        return card;
+    }
     function renderResult() {
-        const mine = best();
-        const sum = totals();
-        const top = Math.max(...sum);
-        $('hero-picture').innerHTML = KPOP_STAGE.stage([ROLE_KEYS[mine]]);
-        $('result-title').textContent = role(mine);
-        $('result-desc').textContent = i18n.t(`roles.${mine}.text`);
+        const result = verdict();
+        const mine = titleRoles(result);
+        const top = result.first.points;
+        const words = i18n.t('reading');
+        const [opening, core] = headline(result);
+        $('hero-picture').innerHTML = KPOP_STAGE.stage(mine.map(i => ROLE_KEYS[i]));
+        $('result-subtitle').textContent = result.tie ? words.co : i18n.t('result.subtitle');
+        $('result-title').replaceChildren(...mine.map(i => line('span', role(i))));
+        $('result-title').classList.toggle('shared', result.tie);
+        $('result-opening').textContent = opening;
+        $('result-desc').textContent = core;
+        $('result-gap').textContent = result.tie ? '' : result.clear ? words.clear : words.close;
+        $('result-tally').replaceChildren(...[result.first, result.second].map(item => {
+            const chip = line('li', role(item.role));
+            chip.append(line('b', `${item.count}/${TOTAL}`));
+            return chip;
+        }));
+        $('evidence-list').replaceChildren(...evidence(result).map(answerCard));
+        const odd = oddAnswer(result);
+        $('odd-lead').textContent = odd ? words.oddLead : words.oddNone;
+        $('odd-card').replaceChildren(...(odd ? [answerCard(odd)] : []));
+        const gap = ['zh', 'ja'].includes(i18n.getCurrentLanguage()) ? '' : ' ';
+        // Team moments come from the visitor's own answers to these four questions.
+        $('memo-good').textContent = [words.goodTeam[answers[1]], words.goodSkill[answers[8]]].join(gap);
+        $('memo-clash').textContent = [words.clashHard[answers[4]], words.clashStress[answers[9]]].join(gap);
+        $('memo-today').textContent = words.todo[result.pair];
         $('share-feedback').textContent = '';
-        $('spectrum-bars').replaceChildren(...sum.map((value, i) => [value, i]).sort((a, b) => (b[0] - a[0]) || (b[1] === mine) - (a[1] === mine)).map(([value, i]) => {
+        $('spectrum-bars').replaceChildren(...ranking().map(({ points: value, role: i }) => {
             const row = document.createElement('div');
-            row.className = i === mine ? 'bar mine' : 'bar';
+            row.className = mine.includes(i) ? 'bar mine' : 'bar';
             const name = document.createElement('span');
             name.textContent = role(i);
             const number = document.createElement('b');
@@ -180,7 +241,8 @@
         $('share-feedback').textContent = i18n.t('share.copyUnavailable');
     }
     function wrap(ctx, text, width) {
-        const parts = /[\u3040-\u30ff\u4e00-\u9fff]/.test(text) ? [...text] : text.split(/(?<= )/);
+        // Chinese and Japanese break between characters, but not inside a Latin word or before a closing mark.
+        const parts = /[\u3040-\u30ff\u4e00-\u9fff]/.test(text) ? text.match(/[「“（]*(?:[A-Za-z0-9]+|.)[、。，！？：；）」”…ーっゃゅょッャュョ]*/gu) : text.split(/(?<= )/);
         const lines = [''];
         parts.forEach(part => {
             const next = lines[lines.length - 1] + part;
@@ -190,7 +252,8 @@
         return lines.map(line => line.trim());
     }
     async function savePicture() {
-        const mine = best();
+        const result = verdict();
+        const mine = titleRoles(result);
         const canvas = document.createElement('canvas');
         canvas.width = 1080;
         canvas.height = 1350;
@@ -204,7 +267,7 @@
         x.fillStyle = '#fff';
         x.fillRect(54, 54, 960, 1230);
         const image = new Image();
-        image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(KPOP_STAGE.stage([mine, ...friends].map(i => ROLE_KEYS[i])))}`;
+        image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(KPOP_STAGE.stage((friends.length ? [mine[0], ...friends] : mine).map(i => ROLE_KEYS[i])))}`;
         await image.decode();
         x.drawImage(image, 54, 54, 960, 552);
         x.lineWidth = 8;
@@ -213,13 +276,23 @@
         x.strokeRect(54, 54, 960, 552);
         x.fillStyle = '#111';
         x.font = '700 36px system-ui, sans-serif';
-        x.fillText(i18n.t('intro.title'), 104, 690, 860);
-        let size = 100;
-        do { x.font = `900 ${size}px system-ui, sans-serif`; size -= 6; } while (x.measureText(role(mine)).width > 860 && size > 48);
-        x.fillText(role(mine), 104, 806, 860);
-        x.font = '500 42px system-ui, sans-serif';
-        let y = 890;
-        wrap(x, i18n.t(`roles.${mine}.text`), 860).slice(0, 5).forEach(line => { x.fillText(line, 104, y); y += 60; });
+        x.fillText(result.tie ? i18n.t('reading.co') : i18n.t('intro.title'), 104, 666, 860);
+        let size = result.tie ? 76 : 100;
+        const names = mine.map(role);
+        do { x.font = `900 ${size}px system-ui, sans-serif`; size -= 6; } while (names.some(name => x.measureText(name).width > 860) && size > 40);
+        let y = 682;
+        names.forEach(name => { y += size + 16; x.fillText(name, 104, y, 860); });
+        // The core sentence, as large as fits above the address.
+        const text = headline(result);
+        const top = y + 70;
+        let lines;
+        let font = 46;
+        do {
+            font -= 2;
+            x.font = `500 ${font}px system-ui, sans-serif`;
+            lines = text.flatMap(part => wrap(x, part, 860));
+        } while (top + (lines.length - 1) * font * 1.36 > 1176 && font > 24);
+        lines.forEach((part, i) => x.fillText(part, 104, top + i * font * 1.36, 860));
         x.font = '800 36px system-ui, sans-serif';
         x.fillText('dopabrain.com/kpop-position', 104, 1236);
         const url = canvas.toDataURL('image/png');
@@ -232,7 +305,7 @@
             return;
         }
         $('card-image').src = url;
-        $('card-image').alt = role(mine);
+        $('card-image').alt = names.join(', ');
         $('card-dialog').showModal();
     }
 

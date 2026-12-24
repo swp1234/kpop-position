@@ -14,7 +14,7 @@
     "intro": "Eğlence testi · resmi seçme veya yetenek değerlendirmesi değildir.",
     "result": "Bu sonuç, bu oturumdaki 12 yanıtını yansıtır. Resmi bir pozisyon veya yetenek testi değildir.",
     "spectrum": "Çubuklar 12 yanıtının dağılımını gösterir, toplumla karşılaştırma değildir.",
-    "tieRule": "Eşitlikte sırayı kendi yanıtların belirler; hiçbir pozisyon kayırılmaz."
+    "tieRule": "Birincilikte eşitlik olursa iki pozisyon birlikte gösterilir. Üç ya da daha fazlası eşitse ikisini yanıtlarının birleşimi seçer."
   },
   "intro": {
     "title": "K-POP Pozisyon Testi",
@@ -47,7 +47,7 @@
     "toggle": "K-POP Rol Testi hakkında",
     "heading1": "Test nasıl çalışır?",
     "text1": "12 durumun her biri yedi pozisyona puan ekler: vokal, lider, rapçi, dansçı, visual, maknae ve all-rounder.",
-    "tieRule": "Eşitlikler yanıtlarına göre çözülür; böylece ilk seçenekler avantaj kazanmaz.",
+    "tieRule": "Her yanıt bir pozisyona 3, ona yakın bir pozisyona 1 puan ekler. Birincilikte eşitlik olursa iki pozisyon birlikte gösterilir. Üç ya da daha fazlası eşitse ikisini yanıtlarının birleşimi seçer.",
     "heading2": "Sonuç ne anlama gelir?",
     "text2": "Gerçek roller gruba ve nesle göre değişir. Bu oyun, takım çalışması ve kendi tarzın üzerine düşünmenin eğlenceli bir yoludur."
   },
@@ -269,5 +269,175 @@
         "line": "Gelecek öz-arketipi keşfedin"
       }
     }
+  },
+  "reading": {
+    "co": "Çıkış kadrosu açıklanıyor: birincilik paylaşıldı",
+    "joint": "İki pozisyon tam olarak aynı puanı aldı. Bu yüzden kadro açıklanırken iki isim birlikte okunuyor.",
+    "close": "Birinci ile ikinci arasında en fazla 3 puan var. Tek bir farklı yanıt sırayı değiştirebilirdi.",
+    "clear": "Birinci, ikincinin en az 4 puan önünde. Bu kez yanıtlarının yönü oldukça belirgindi.",
+    "tally": "12 yanıttan bu pozisyonu gösterenler",
+    "sheet": "Stajyer değerlendirme formu",
+    "why": "Bu sonucu ortaya çıkaran yanıtlar",
+    "odd": "Başka kutuya düşen yanıt",
+    "oddLead": "Bu yanıt ne birinci ne de ikinci pozisyonunu gösteriyordu.",
+    "oddNone": "Başka kutuya düşen yanıt yok. 12 yanıtın hepsi yukarıdaki iki pozisyonu gösterdi.",
+    "memo": "Kadro notları",
+    "good": "Bu anı sen üstlen",
+    "clash": "Burada sürtüşme çıkabilir",
+    "today": "Bugün prova odasında dene",
+    "points": "Her yanıt bir pozisyona 3, ona yakın bir pozisyona 1 puan ekler.",
+    "lead": [
+      "Şarkı söyleme ve duyguyu anlatma yanıtları en öne çıktı.",
+      "İnsanları toplama ve yön verme yanıtları en öne çıktı.",
+      "Fikrini ve zevkini açıkça gösteren yanıtlar en öne çıktı.",
+      "Bedeni harekete geçiren yanıtlar en öne çıktı.",
+      "Nasıl göründüğünü özenle seçtiğin yanıtlar en öne çıktı.",
+      "Gülmek, birine yaslanmak ve rahat olmakla ilgili yanıtlar en öne çıktı.",
+      "Nerede ihtiyaç varsa oraya geçtiğin yanıtlar en öne çıktı."
+    ],
+    "pair": [
+      "Şarkı söyleyen bir kaptan gibisin: Nakaratın ortasında bile ritmi kaçıran birine göz işaretiyle yardım edersin.",
+      "Melodiyle açar, söyleyeceğini rap ile tamamlarsın. Tek şarkıda iki sesin var.",
+      "Koreografi nefesini kesse de son notayı bırakmak istemezsin. İkisini birden istiyorsun.",
+      "Duyguyu sesin taşır, etkisini yüzün sürdürür. Kapanıştaki yakın çekim sana yakışır.",
+      "Sahnede bütün duygunla söyler, iner inmez “İyi miydim?” diye sorarsın.",
+      "Kendi bölümünü derinden söyler, ne olur ne olmaz diye başkalarınınkini de gizlice ezberlersin.",
+      "Lafı dolandırmaz, bir de sonuç getirirsin. Sen varken toplantılar kısalır.",
+      "Anlatmak yetmeyince öne çıkar, hareketi gösterirsin.",
+      "Ekibin ne yaptığını da nasıl göründüğünü de düşünürsün. Konsept toplantısında yerin hazır.",
+      "Prova saatini de atıştırma molasını da aynı ciddiyetle takip edersin. Kimseyi korkutmadan yönetirsin.",
+      "İşleri paylaştırır, kimsenin almadığını sessizce kendin alırsın.",
+      "Konuşmanda da hareketinde de ritim var. Müzik başlayınca yerinde durman zor.",
+      "Tek bir dize ve tek bir kıyafet aynı zevki gösterir. Konseptin belli.",
+      "Sert bir bölüm söyler, hemen ardından gülmeye başlarsın. Bu tezat senin çekiciliğin.",
+      "Kendi rengini korur, yine de neredeyse her şarkıya dört ölçü ekleyebilirsin.",
+      "Hareket kadar duruşu da düşünürsün. Tek kişilik kamera kaydın izlenmeye değer.",
+      "Prova uzayınca bir şakayla enerjiyi geri getirir, yeniden zıplamaya başlarsın.",
+      "Önce bedenin öğrenir; dizilişte boşluk açıldığında çoktan oradasındır.",
+      "Açıyı ciddiyetle seçer, sonra komik bir yüz yaparsın. Kamera arkası fotoğrafların daha eğlenceli.",
+      "Ferah konseptten karanlık konsepte, kıyafetini ve ifadeni çabucak değiştirirsin.",
+      "Hemen sorar, öğrendiğini hemen kullanır, her bölüme bir göz atarsın."
+    ],
+    "pick": [
+      [
+        "Çoğu kişinin başkasına bıraktığı bölümü sen aldın. Sesinin öne çıktığı anı bekliyor gibisin.",
+        "Kendi sırandan önce herkesin sırasını düşündün. Karaokede bile sunucu koltuğuna sen oturuyorsun.",
+        "Sözlerin en iyi oturduğu yeri aradın. Kısa bir an, ama sana benzesin istedin.",
+        "Şarkı başlayınca dinlemek yetmedi. Senin için eğlenmek, iyi yapmak kadar önemli."
+      ],
+      [
+        "Herkesin önünde durulan anı seçtin. Heyecanlansan da mikrofonun olduğu yer seni çekiyor.",
+        "Kendi payından önce ekibin aynı yöne bakıp bakmadığına baktın. Genel prova günü liste senin elinde.",
+        "Görünüşü de işin parçası saydın. Bir ekibin ilk izlenimi böyle oluşur.",
+        "Görevini baştan sabitlemedin, boş kalan yeri aradın. Diziliş değişse de yerini çabuk bulursun."
+      ],
+      [
+        "Bugünden neyin kalacağını kendin seçiyorsun. Nasıl göründüğüne de kendin karar vermek istiyorsun.",
+        "Kendini yüzünden çok şarkılar ve sözlerle anlatıyorsun. Zevkin senin profilin.",
+        "Yalnızca havalı anları değil, rahat ve sevimli anları gösteriyorsun. Bu yanıtta kendini zorla beğendirme çabası yok.",
+        "Paylaşımdan çok karşılıklı konuşmaya önem veriyorsun. Yorumlarda bile insanlarla ilgileniyorsun."
+      ],
+      [
+        "Bütün gösterinin içinde bir sesin duygusunu aradın. Belki seyirciye vermek istediğin de budur.",
+        "Herkesin aynı anda vurduğu anın tam ortasına baktın. Ritimle güç birbirine oturunca heyecanlanıyorsun.",
+        "Tek bir şeyle parlayanı değil, bölümleri birbirine bağlayanı fark ettin. Her şeyi dengeli yapmak sana havalı geliyor.",
+        "Bir saniyede akılda kalan yüzü fark ettin. İfadeyi ve havayı çabuk okuyorsun."
+      ],
+      [
+        "Ortalık karışıkken bile önce sıraya koydun. Ekip durduğunda sonraki adımı söyleyen sensin.",
+        "Ortam bozulmasın diye lafı dolandırmadın. Düşündüğünle söylediğin birbirine yakın.",
+        "Tek başına dayanmak yerine elini kaldırdın. “Bana yardım et” diyebiliyorsun.",
+        "Tek bir çözüme tutunmadın, kendi yerini değiştirdin. Duruma göre rol değiştiriyorsun."
+      ],
+      [
+        "Öylece çekilmiyor, sevdiğin kareyi arıyorsun. Tek bir fotoğrafa bile emek veriyorsun.",
+        "Havalı görünmektense mutlu görünmeyi seçtin. Kamera önünde şakayla rahatlıyorsun.",
+        "Kıpırdamadan durmak az gelmiş olmalı. Duran bir fotoğrafta bile hareket bırakıyorsun.",
+        "Gülümseme yerine hava taşıyan bir fotoğraf seçtin. Bir duygu tek kareye sığsın istiyorsun."
+      ],
+      [
+        "Sesin yavaş yavaş içe işlediği şarkıları seçtin. Müzikte ilk duyduğun şey duygu.",
+        "Güçlü ritmin üstünde net sözler seçtin. Ne diyeceğini bilen müzik seni çekiyor.",
+        "Seni gerçekten yerinden oynatan şarkıları seçtin. Bir parça iyi mi, önce ayakların anlıyor.",
+        "Tek bir türe yerleşmedin. Eline hangi şarkı verilse iyi bir yanını bulursun."
+      ],
+      [
+        "Arkadaşların güvenecek birini ararken bu lakabı hatırlıyor. Grupta “Tamam, yedide” yazan sensin.",
+        "Arkadaşların kıyafet seçerken bu lakabı hatırlıyor. Belki de gözüne güvendikleri için soruyorlar.",
+        "Arkadaşların birini şımartmak isteyince bu lakabı hatırlıyor. Ağır bir havayı biraz hafifletiyorsun.",
+        "Arkadaşların farklı bir fikir duymak isteyince bu lakabı hatırlıyor. Kendi ölçün modadan önce geliyor."
+      ],
+      [
+        "Hissettiğini başkalarının duyacağı sözlere çevirmeyi seçtin. Mikrofonu sana vermek için iyi bir neden.",
+        "Dayanan ve hatırlayan bir bedeni seçtin. Aynı hareketin on kez tekrarlandığı gün bu yanıt parlar.",
+        "Tek başına iyi olmaktansa herkesi harekete geçirmeyi seçtin. Fikirlerin ayrıldığı bir odada en çok bu işe yarar.",
+        "Zaten bildiklerinden çok öğrenme hızını seçtin. Bölümün aniden değişse daha az şaşırırsın."
+      ],
+      [
+        "Zor bir günde kapıyı kapatmak yerine birinin yanına gittin. Yaslanmayı da ekip işi sayıyorsun.",
+        "Zor duyguyu içinde tutmadın, sesle dışarı verdin. Şarkı söylemek hem proban hem molan.",
+        "Duyguyu cümlelere dökerek çözdün. O notlardan biri bir gün bir şarkının ilk dizesi olabilir.",
+        "Düşünüp durmadan önce bedenini hareket ettirdin. Terledikten sonra konuşmak sana kolay geliyor."
+      ],
+      [
+        "Hem modaya hem uyuma dikkat eden bir görünüm seçtin. Giyinmek günün ilk sahnesi.",
+        "Derli toplu olandan çok tavrı olan kıyafeti seçtin. Giysilerin senin gibi konuşuyor.",
+        "Çok süslü olandan çok renkli ve rahat olanı seçtin. Belki kolay konuşulan biri gibi görünmek istiyorsun.",
+        "Sabit bir tarz yerine ortama uyanı seçtin. Konsept değişse de çabuk alışırsın."
+      ],
+      [
+        "Elinde ödülle tek başına değil, bir ekibin önünde hayal ettin kendini. Sorumluluk getiren koltuktan kaçmıyorsun.",
+        "Çok şey denemek yerine tek bir şeyde derinleşmeyi seçtin. Tek bir tiz nota için aylarını verebilirsin.",
+        "Sabit bir yer yerine hareketli bir hayat seçtin. Hiç bilmediğin bir şehirde de sahne bulursun.",
+        "Tek bir unvana sığmayan bir gelecek seçtin. Çok şey istemek, listeyi kısaltman için bir neden değil."
+      ]
+    ],
+    "goodTeam": [
+      "Sunuma gönüllü olduğunu söyledin. Tanıtım gösterisindeki ilk selam gibi, başlangıcın heyecanlandırdığı anda öne çık.",
+      "Herkesi aynı yöne götürdüğünü söyledin. Bölüm paylaşımında fikirlerin ayrıldığı gün toplantıyı sen yönet.",
+      "Özenli bir sunum hazırladığını söyledin. Albüm fotoğraflarının seçileceği gün ilk sözü sen al.",
+      "Ne eksikse onu yaptığını söyledin. Biri gelemeyip diziliş değiştiğinde o yere sen geç."
+    ],
+    "goodSkill": [
+      "Kendini ifade etmene de güveniyorsun; hayranlara söylenecek son sözler sana yakışır.",
+      "Dayanıklılığına da güveniyorsun; herkes yorulmuşken son tekrarda ritmi saymak sana yakışır.",
+      "İkna gücüne de güveniyorsun; prova odası için bir saat daha istemeye gitmek sana yakışır.",
+      "Çabuk da öğreniyorsun; o gün değişen koreografiyi kapıp yanındakine göstermek sana yakışır."
+    ],
+    "clashHard": [
+      "Doğrudan çözüme gidiyorsun. Hâlâ üzgün olan bir üye, konuşmanın çok erken bittiğini hissedebilir.",
+      "Düşündüğünü hemen söylüyorsun. Provadan yorgun çıkan bir üye, öneriyi eleştiri gibi duyabilir.",
+      "Yardımı erkenden istiyorsun. Her şeyi kendi çözen bir üyeyle, konuyu ne zaman açacağınız uyuşmayabilir.",
+      "Yolda rol değiştiriyorsun. Görevlerin önceden belli olmasını isteyen bir üyenin kafası karışabilir."
+    ],
+    "clashStress": [
+      "Zor bir günde yanında birini isterken karşındaki sessizlik arıyorsa süre söyle: “On dakika yanımda kalır mısın?”",
+      "Zor bir günde şarkıyla rahatlarken önce dinlenmek isteyen var mı diye bak, boş bir oda bul.",
+      "Zor bir günde susup yazarsan kızgın olduğun sanılabilir. Önce tek cümle bırak: “Toparlayayım, sonra anlatırım.”",
+      "Zor bir günde hareket etmek istersin ama ötekiler çoktan yorulmuş olabilir. “Bir daha!” demeden önce ara isteyip istemediklerini sor."
+    ],
+    "todo": [
+      "Sevdiğin bir nakarattan tek satır söyle, sonra dinleyene en iyi hangi kelimenin duyulduğunu sor.",
+      "Dört dize al. Bir kez şarkı gibi, bir kez konuşur gibi söyle. Sana en çok benzeyeni işaretle.",
+      "Yerinde adım atarken bir nakarat söyle. Nefesinin kesildiği yer, sıradaki çalışma noktan.",
+      "Aynanın önünde bir satır söyle ve son ifadeni üç saniye tut.",
+      "Şarkıdan bir satır kaydet, yanında rahat ettiğin bir arkadaşına gönder ve beğendiği tek bir şeyi sor.",
+      "Her zamanki melodiyi bırak, bir satır boyunca ikinci sese ya da arka vokale eşlik et.",
+      "Bugün söylemen gerekeni üç cümleye indir, sonra birine aynen söyle.",
+      "Dört kolay hareket seç ve hiç konuşmadan, yalnızca göstererek birine öğret.",
+      "Grubunun konseptini bir renk, bir kıyafet ve bir kelimeyle belirle, bir arkadaşına göster.",
+      "Arkadaşlarınla bir plan yaparken söze “Ne atıştıracağız?” diye başla.",
+      "Bugünkü üç işten birini başkasından iste. Her boşluğu kendin doldurmama çalışması bu.",
+      "Bir ritim aç: 30 saniye yalnızca sözlerle, 30 saniye yalnızca bedeninle eşlik et.",
+      "Seni tanıtan tek bir dize yaz, sonra ona uyan bir kıyafet seç.",
+      "En sert yüzünle selamını rap gibi söyle. Gülersen gösteri orada biter.",
+      "Hiç dinlemediğin bir türden şarkı seç ve üstüne kendi dört ölçünü ekle.",
+      "Bir hareketini çek ve üç donmuş kare seç. En sevdiğin duruş senin imza hareketin.",
+      "Sevdiğin bir şarkıya bilerek komik bir hareket ekle ve sonuna kadar dans et.",
+      "Bildiğin bir danstan sekiz sayı al, sağla solu değiştirerek yap.",
+      "En havalı ve en komik yüzünle birer fotoğraf çek, komik olanı da silme.",
+      "Bir kıyafet seç ve iki farklı biçimde giy: gündelik ve sahnelik.",
+      "Hiç denemediğin bir şey seç ve iyi yapan birine sor: “Bu nasıl yapılıyor?”"
+    ]
   }
 }

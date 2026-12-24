@@ -14,7 +14,7 @@
     "intro": "Quiz zur Unterhaltung · kein Casting und keine offizielle Talentbewertung.",
     "result": "Das Ergebnis zeigt deine 12 Antworten aus dieser Runde. Es ist keine offizielle Position und kein Talenttest.",
     "spectrum": "Die Balken zeigen die Verteilung deiner 12 Antworten, keinen Vergleich mit anderen Menschen.",
-    "tieRule": "Bei Gleichstand entscheiden deine eigenen Antworten, ohne eine Position zu bevorzugen."
+    "tieRule": "Bei Gleichstand auf Platz eins siehst du beide Positionen. Sind es drei oder mehr, entscheidet die Kombination deiner Antworten, welche zwei."
   },
   "intro": {
     "title": "K-POP Rollen-Test",
@@ -47,7 +47,7 @@
     "toggle": "Über das K-POP-Rollenquiz",
     "heading1": "So funktioniert das Quiz",
     "text1": "Jede der 12 Situationen gibt Punkte für sieben Positionen: Gesang, Leader, Rap, Tanz, Visual, Maknae und All-Rounder.",
-    "tieRule": "Bei Gleichstand entscheiden deine Antworten, damit die ersten Optionen keinen Vorteil haben.",
+    "tieRule": "Jede Antwort gibt einer Position 3 Punkte und einer verwandten 1 Punkt. Bei Gleichstand auf Platz eins siehst du beide Positionen. Sind es drei oder mehr, entscheidet die Kombination deiner Antworten, welche zwei.",
     "heading2": "Was das Ergebnis bedeutet",
     "text2": "Echte Rollen unterscheiden sich je nach Gruppe und Generation. Das Spiel ist nur eine unterhaltsame Art, über Teamarbeit und den eigenen Stil nachzudenken."
   },
@@ -269,5 +269,175 @@
         "line": "Entdecke dein zukünftiges Selbst"
       }
     }
+  },
+  "reading": {
+    "co": "Debüt-Bekanntgabe: geteilter erster Platz",
+    "joint": "Zwei Positionen haben genau gleich viele Punkte. Bei dieser Debüt-Bekanntgabe werden deshalb beide Namen zusammen verlesen.",
+    "close": "Platz eins und zwei liegen höchstens 3 Punkte auseinander. Eine andere Antwort hätte die Reihenfolge drehen können.",
+    "clear": "Platz eins liegt mindestens 4 Punkte vor Platz zwei. Deine Antworten hatten diesmal eine recht klare Richtung.",
+    "tally": "Antworten von 12, die auf diese Position zeigen",
+    "sheet": "Bewertungsbogen",
+    "why": "Die Antworten hinter diesem Ergebnis",
+    "odd": "Die Antwort im anderen Feld",
+    "oddLead": "Diese Antwort zeigte weder auf deinen ersten noch auf deinen zweiten Platz.",
+    "oddNone": "Keine Antwort landete in einem anderen Feld. Alle 12 zeigten auf die beiden Positionen oben.",
+    "memo": "Notizen zur Debütgruppe",
+    "good": "Übernimm diesen Moment",
+    "clash": "Hier könnte es haken",
+    "today": "Heute im Probenraum ausprobieren",
+    "points": "Jede Antwort gibt einer Position 3 Punkte und einer verwandten 1 Punkt.",
+    "lead": [
+      "Antworten rund ums Singen und um Gefühle lagen ganz vorn.",
+      "Antworten, die Leute zusammenbringen und eine Richtung vorgeben, lagen ganz vorn.",
+      "Antworten, die deine Meinung und deinen Geschmack zeigen, lagen ganz vorn.",
+      "Antworten mit viel Bewegung lagen ganz vorn.",
+      "Antworten, bei denen du dein Bild sorgfältig wählst, lagen ganz vorn.",
+      "Antworten mit Lachen, Anlehnen und Lockersein lagen ganz vorn.",
+      "Antworten, bei denen du dorthin gehst, wo etwas fehlt, lagen ganz vorn."
+    ],
+    "pair": [
+      "Du leitest singend: Mitten im Refrain siehst du, wer aus dem Takt kommt, und hilfst mit einem Blick.",
+      "Du öffnest mit der Melodie und sagst den Rest im Rap. In einem Song stecken bei dir zwei Stimmen.",
+      "Auch wenn die Choreo dir den Atem nimmt, willst du den letzten Ton nicht loslassen. Du willst beides.",
+      "Deine Stimme bringt das Gefühl, dein Gesicht hält es fest. Die letzte Nahaufnahme passt zu dir.",
+      "Auf der Bühne singst du mit vollem Gefühl, danach fragst du sofort: „War ich gut?“",
+      "Du singst deinen Part mit Tiefe und lernst heimlich auch die der anderen, für alle Fälle.",
+      "Du redest nicht um die Sache herum und lieferst gleich ein Ergebnis. Mit dir werden Besprechungen kürzer.",
+      "Wenn Erklären nicht reicht, gehst du nach vorn und zeigst den Schritt.",
+      "Du achtest darauf, was die Gruppe tut und wie sie wirkt. Beim Konzept-Treffen wirst du gebraucht.",
+      "Probenplan und Snackpause nimmst du gleich ernst. Vor deiner Leitung hat niemand Angst.",
+      "Du verteilst die Aufgaben und nimmst still die, die übrig bleibt.",
+      "In deinen Worten steckt Rhythmus und in deinen Bewegungen auch. Läuft ein Beat, hältst du kaum still.",
+      "Eine Zeile und ein Outfit zeigen denselben Geschmack. Dein Konzept steht.",
+      "Du haust eine harte Strophe raus und musst sofort lachen. Dieser Kontrast macht dich aus.",
+      "Du behältst deine Farbe und bekommst trotzdem in fast jeden Song vier Takte unter.",
+      "Du denkst an den Stopp genauso wie an den Schritt. Deine Solo-Kamera wäre sehenswert.",
+      "Wenn die Probe sich zieht, holst du mit einem Witz die Energie zurück und springst weiter.",
+      "Dein Körper lernt zuerst, und wenn in der Formation eine Lücke entsteht, stehst du schon drin.",
+      "Den Winkel wählst du ernsthaft, dann ziehst du eine Grimasse. Deine Backstage-Fotos gewinnen.",
+      "Von frisch zu düster: Outfit und Ausdruck wechselst du im Handumdrehen.",
+      "Du fragst sofort, nutzt Gelerntes sofort und schaust in jeden Part mal rein."
+    ],
+    "pick": [
+      [
+        "Du hast den Teil genommen, den die meisten gern anderen überlassen. Auf den Moment, in dem man deine Stimme hört, scheinst du dich zu freuen.",
+        "Du hast zuerst an alle gedacht und dann an deinen Song. Selbst beim Karaoke landest du in der Moderation.",
+        "Du hast die Stelle gesucht, an der die Worte sitzen. Sie ist kurz, und sie sollte nach dir klingen.",
+        "Der Song lief, und Zuhören war dir zu wenig. Spaß zählt für dich so viel wie Können."
+      ],
+      [
+        "Du hast den Moment gewählt, in dem man vor allen steht. Aufgeregt oder nicht, der Platz am Mikro zieht dich an.",
+        "Du hast erst geschaut, ob alle in dieselbe Richtung gehen, dann auf deinen Teil. Am Tag der Generalprobe hältst du die Checkliste.",
+        "Für dich gehört das Aussehen zur Arbeit. So entsteht der erste Eindruck einer Gruppe.",
+        "Du hast dich nicht festgelegt, sondern die Lücke gesucht. Ändert sich die Formation, findest du schnell deinen Platz."
+      ],
+      [
+        "Du wählst selbst, was von heute bleibt. Wie andere dich sehen, bestimmst du gern mit.",
+        "Du stellst dich eher mit Songs und Worten vor als mit deinem Gesicht. Dein Geschmack ist dein Profil.",
+        "Du zeigst die gemütlichen, süßen Momente und nicht nur die eindrucksvollen. Diese Antwort will nicht krampfhaft cool wirken.",
+        "Das Hin und Her ist dir wichtiger als der Post. Selbst in den Kommentaren kümmerst du dich um Leute."
+      ],
+      [
+        "Bei all der Show hast du auf das Gefühl in einer Stimme gehört. Vielleicht möchtest du dem Publikum genau das geben.",
+        "Du hast in die Mitte geschaut, als alle zugleich trafen. Wenn Takt und Kraft zusammenpassen, begeistert dich das.",
+        "Dir fiel auf, wer die Teile verbindet, nicht wer mit einer Sache glänzt. Vielseitigkeit findest du cool.",
+        "Dir fiel das Gesicht auf, das nach einer Sekunde hängen bleibt. Ausdruck und Stimmung liest du schnell."
+      ],
+      [
+        "Selbst im Durcheinander hast du zuerst sortiert. Wenn die Gruppe stockt, nennst du den nächsten Schritt.",
+        "Du bist nicht um die Sache herumgegangen, um die Stimmung zu schonen. Denken und Sagen liegen bei dir nah beieinander.",
+        "Du hast die Hand gehoben und es nicht allein ausgehalten. „Hilf mir“ kannst du sagen.",
+        "Du hast nicht an einer Lösung festgehalten, sondern deinen Platz gewechselt. Je nach Szene übernimmst du eine andere Rolle."
+      ],
+      [
+        "Du lässt dich nicht einfach knipsen, du suchst das Bild, das dir gefällt. Schon ein einziges Foto ist dir Mühe wert.",
+        "Fröhlich aussehen war dir wichtiger als eindrucksvoll aussehen. Mit Quatsch wirst du vor der Kamera locker.",
+        "Stillstehen war dir wohl zu wenig. Selbst auf einem Foto lässt du Bewegung zurück.",
+        "Du hast Stimmung gewählt und kein Lächeln. Ein Gefühl soll in ein einziges Bild passen."
+      ],
+      [
+        "Du hast Songs gewählt, in denen die Stimme langsam einsinkt. Als Erstes hörst du das Gefühl.",
+        "Du hast einen harten Beat mit klaren Worten gewählt. Musik, die etwas zu sagen hat, zieht dich an.",
+        "Du hast Songs gewählt, die dich buchstäblich bewegen. Ob ein Track gut ist, wissen deine Füße zuerst.",
+        "Du hast dich auf kein Genre festgelegt. Egal welcher Song kommt, du fändest etwas Gutes daran."
+      ],
+      [
+        "An diesen Spitznamen denken Freunde, wenn sie Halt suchen. Im Gruppenchat schreibst du „Also um sieben“.",
+        "An diesen Spitznamen denken Freunde bei der Kleiderwahl. Vielleicht fragen sie, weil sie deinem Blick trauen.",
+        "An diesen Spitznamen denken Freunde, wenn sie jemanden umsorgen wollen. Eine schwere Stimmung machst du etwas leichter.",
+        "An diesen Spitznamen denken Freunde, wenn sie eine andere Meinung hören wollen. Dein Maßstab kommt vor dem Trend."
+      ],
+      [
+        "Du hast gewählt, Gefühle in hörbare Worte zu verwandeln. Ein guter Grund, dir das Mikro zu geben.",
+        "Du hast einen Körper gewählt, der durchhält und sich erinnert. Am Tag mit zehn Wiederholungen glänzt diese Antwort.",
+        "Du bringst lieber alle in Bewegung, als allein gut zu sein. In einem Raum voller Meinungen hilft das am meisten.",
+        "Dein Lerntempo war dir wichtiger als das, was du schon kannst. Ein plötzlicher Partwechsel würde dich weniger schrecken."
+      ],
+      [
+        "An einem schweren Tag bist du zu Menschen gegangen und hast die Tür nicht zugemacht. Anlehnen gehört für dich zum Teamwork.",
+        "Du hast das Schwere nicht geschluckt, sondern hinausgesungen. Singen ist für dich Probe und Pause zugleich.",
+        "Du hast das Gefühl in Sätze gebracht. Aus so einer Notiz könnte einmal die erste Zeile eines Songs werden.",
+        "Du hast dich bewegt, statt weiter zu grübeln. Nach dem Schwitzen redet es sich für dich leichter."
+      ],
+      [
+        "Du hast einen Look gewählt, bei dem Trend und Kombination stimmen. Anziehen ist deine erste Bühne des Tages.",
+        "Haltung war dir bei der Kleidung wichtiger als Ordentlichkeit. Dein Outfit spricht wie du.",
+        "Hell und bequem war dir lieber als herausgeputzt. Vielleicht möchtest du leicht ansprechbar wirken.",
+        "Du richtest dich nach dem Anlass und nicht nach einem festen Stil. Wechselt das Konzept, passt du schnell hinein."
+      ],
+      [
+        "Du hast dich vor einem Team gesehen und nicht allein mit Pokal. Einem Platz mit Verantwortung weichst du nicht aus.",
+        "Du gehst lieber bei einer Sache in die Tiefe, als vieles zu probieren. Für einen einzigen hohen Ton könntest du Monate üben.",
+        "Du hast ein Leben unterwegs gewählt und keinen festen Platz. Auch in einer fremden Stadt fändest du eine Bühne.",
+        "Du hast eine Zukunft gewählt, die in keinen einzelnen Titel passt. Viele Wünsche sind für dich kein Grund zu streichen."
+      ]
+    ],
+    "goodTeam": [
+      "Du meldest dich für Präsentationen. Geh also nach vorn, wenn der Anfang nervös macht, etwa bei der ersten Begrüßung im Showcase.",
+      "Du hältst alle zusammen. Leite also das Treffen an dem Tag, an dem sich niemand über die Parts einig wird.",
+      "Du gestaltest schöne Unterlagen. Sag also als Erstes deine Meinung, wenn die Albumfotos ausgesucht werden.",
+      "Du übernimmst, was fehlt. Spring also ein, wenn jemand ausfällt und die Formation sich ändert."
+    ],
+    "goodSkill": [
+      "Du vertraust auch auf deinen Ausdruck. Die Abschiedsworte an die Fans passen zu dir.",
+      "Du vertraust auch auf deine Ausdauer. Beim letzten müden Durchlauf den Takt zu zählen passt zu dir.",
+      "Du vertraust auch auf deine Überzeugungskraft. Um eine Stunde mehr im Probenraum zu bitten passt zu dir.",
+      "Du lernst auch schnell. Eine Änderung vom selben Tag zu lernen und nebenan zu zeigen passt zu dir."
+    ],
+    "clashHard": [
+      "Du gehst direkt zur Lösung. Wer noch traurig ist, könnte finden, dass das Gespräch zu früh vorbei war.",
+      "Du sagst sofort, was du denkst. Wer nach der Probe erschöpft ist, könnte einen Rat als Kritik hören.",
+      "Du bittest früh um Hilfe. Mit jemandem, der alles allein löst, passt vielleicht der Zeitpunkt zum Reden nicht zusammen.",
+      "Du wechselst unterwegs die Rolle. Wer Aufgaben gern vorher festlegt, könnte den Überblick verlieren."
+    ],
+    "clashStress": [
+      "Wenn du an einem schweren Tag Nähe suchst und jemand Ruhe braucht, nenn eine Zeit: „Bleibst du zehn Minuten bei mir?“",
+      "Wenn du dir an einem schweren Tag etwas von der Seele singst, schau erst, ob jemand Ruhe braucht, und such einen leeren Raum.",
+      "Wenn du an einem schweren Tag still schreibst, wirkt das vielleicht wie Ärger. Sag vorher kurz: „Ich sortiere mich und rede dann.“",
+      "Wenn du an einem schweren Tag Bewegung brauchst, sind andere vielleicht schon erschöpft. Frag vor dem „Noch mal!“, ob sie eine Pause möchten."
+    ],
+    "todo": [
+      "Sing eine Zeile aus einem Refrain, den du magst, und frag, welches Wort am besten ankam.",
+      "Nimm vier Songzeilen: einmal singen, einmal sprechen. Markiere die Zeile, die am meisten nach dir klingt.",
+      "Tritt auf der Stelle und sing dabei einen Refrain. Wo dir die Luft ausgeht, übst du als Nächstes.",
+      "Sing vor dem Spiegel eine Zeile und halte den letzten Ausdruck drei Sekunden lang.",
+      "Nimm eine gesungene Zeile auf, schick sie einer vertrauten Person und bitte um genau eine Sache, die ihr gefiel.",
+      "Lass die übliche Melodie weg und sing eine Zeile lang die zweite Stimme oder den Chor mit.",
+      "Kürze das, was du heute sagen musst, auf drei Sätze und sag sie genau so einer Person.",
+      "Such vier leichte Schritte aus und bring sie jemandem nur durch Zeigen bei, ganz ohne Worte.",
+      "Leg das Konzept deiner Gruppe mit einer Farbe, einem Kleidungsstück und einem Wort fest und zeig es jemandem.",
+      "Wenn du das nächste Mal etwas mit Freunden planst, frag zuerst: „Was gibt’s zu knabbern?“",
+      "Bitte bei drei Aufgaben von heute jemanden, eine zu übernehmen. So übst du, nicht jede Lücke selbst zu füllen.",
+      "Mach einen Beat an: 30 Sekunden nur mit Worten, 30 Sekunden nur mit dem Körper.",
+      "Schreib eine Songzeile, die dich vorstellt, und such ein Kleidungsstück dazu aus.",
+      "Rappe eine Begrüßung mit deinem grimmigsten Gesicht. Wenn du lachen musst, ist die Show genau da zu Ende.",
+      "Nimm einen Song aus einem Genre, das du nie hörst, und leg vier eigene Takte darüber.",
+      "Film einen Schritt und such drei Standbilder aus. Der Stopp, der dir am besten gefällt, ist dein Markenzeichen.",
+      "Bau absichtlich eine alberne Bewegung in einen Lieblingssong ein und tanz ihn bis zum Ende.",
+      "Nimm acht Zählzeiten aus einem Tanz, den du kennst, und vertausche links und rechts.",
+      "Mach ein Foto mit deinem coolsten und eins mit deinem albernsten Gesicht. Lösch das alberne nicht.",
+      "Nimm ein Kleidungsstück und trag es auf zwei Arten: für den Alltag und für die Bühne.",
+      "Such dir etwas aus, das du noch nie gemacht hast, und frag jemanden, der es gut kann: „Wie geht das?“"
+    ]
   }
 }

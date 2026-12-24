@@ -1,6 +1,6 @@
 const STATIC_EN_FALLBACK = {
     app: {
-        title: 'K-POP Role Quiz - Playful 12-Question Test | DopaBrain',
+        title: 'K-POP Position Test - What\'s Your Idol Role? | DopaBrain',
         description: 'Take a playful 12-question K-POP role quiz and compare your answer scores across seven role labels. For entertainment only; not an official role, personality test, or talent assessment.',
         ogDescription: 'A just-for-fun K-POP role result based on your 12 answers. Role labels vary and this is not an official or talent assessment.',
         skipLink: 'Skip to main content',
@@ -14,10 +14,10 @@ const STATIC_EN_FALLBACK = {
         intro: 'Playful entertainment quiz · not an official role, personality test, or talent assessment.',
         result: 'This result describes only the answer pattern in this attempt. It is not an official K-POP role or a personality or talent assessment.',
         spectrum: 'These bars compare only your 12 answers. They are relative scores, not population percentiles.',
-        tieRule: "If labels tie, a deterministic hash of this attempt's answer sequence chooses among only the tied labels. The same answers produce the same result, and the first label is not automatically favored."
+        tieRule: "If first place is tied, both positions are shown. With three or more tied, your combination of answers picks the two."
     },
     intro: {
-        title: 'K-POP Role Quiz',
+        title: 'K-POP Position Test',
         subtitle: 'Which K-POP-inspired role label will your answers score highest?',
         meta1: '12 Questions',
         meta2: 'About 2 min',
@@ -68,10 +68,10 @@ const STATIC_EN_FALLBACK = {
         result4: 'All-Rounder — versatility score'
     },
     about: {
-        toggle: 'About the K-POP Role Quiz',
+        toggle: 'About the K-POP Position Test',
         heading1: 'How this playful quiz works',
         text1: 'Each of the 12 answers adds points to seven K-POP-inspired role labels. The result shows the label with the highest total and a relative score spectrum for this attempt.',
-        tieRule: "If labels tie, a deterministic hash of this attempt's answer sequence chooses among only the tied labels. Repeating the same answers gives the same result, and the first label is not automatically favored.",
+        tieRule: "Each answer gives 3 points to one position and 1 point to a neighboring one. If first place is tied, both positions are shown. With three or more tied, your combination of answers picks the two.",
         heading2: 'What this result does not mean',
         text2: 'Role labels vary across groups and eras. This game does not test singing, dancing, appearance, age, personality, or professional potential. Results are not official member positions and DopaBrain is not affiliated with any artist or agency.'
     },

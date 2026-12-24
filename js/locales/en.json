@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "K-POP Role Quiz - What's Your Idol Position? | DopaBrain",
+    "title": "K-POP Position Test - What's Your Idol Role? | DopaBrain",
     "description": "Take this fun 12-question quiz to discover your K-POP group position: Main Vocal, Main Dancer, Main Rapper, Leader, Visual, Maknae, or All-Rounder.",
     "ogDescription": "If you debuted in a K-POP idol group, what role would you play? Find your best matching position with 12 relatable scenarios.",
     "skipLink": "Skip to main content",
@@ -14,10 +14,10 @@
     "intro": "Playful entertainment quiz · not an official agency casting or talent evaluation.",
     "result": "This result reflects your 12 answer choices in this session. It is not an official K-POP role assignment or talent test.",
     "spectrum": "These bars show the relative distribution of your 12 answers, not general population percentiles.",
-    "tieRule": "Ties are resolved fairly via a deterministic answer hash to prevent position bias."
+    "tieRule": "If first place is tied, both positions are shown. With three or more tied, your combination of answers picks the two."
   },
   "intro": {
-    "title": "K-POP Role Quiz",
+    "title": "K-POP Position Test",
     "subtitle": "Which K-POP idol position fits your vibe best?",
     "meta1": "12 Questions",
     "meta2": "About 2 min",
@@ -44,10 +44,10 @@
     "copyUnavailable": "Clipboard access is unavailable."
   },
   "about": {
-    "toggle": "About the K-POP Role Quiz",
+    "toggle": "About the K-POP Position Test",
     "heading1": "How this quiz works",
     "text1": "Each of the 12 scenarios adds weighted points toward seven archetypal K-POP positions: Vocal, Leader, Rapper, Dancer, Visual, Maknae, and All-Rounder.",
-    "tieRule": "Ties are resolved deterministically using an answer sequence hash to avoid favoring early options.",
+    "tieRule": "Each answer gives 3 points to one position and 1 point to a neighboring one. If first place is tied, both positions are shown. With three or more tied, your combination of answers picks the two.",
     "heading2": "What this result means",
     "text2": "Real K-POP group dynamics evolve across generations. This game is an entertaining reflection designed to celebrate group teamwork and individuality."
   },
@@ -269,5 +269,175 @@
         "line": "Discover your future archetype"
       }
     }
+  },
+  "reading": {
+    "co": "Debut lineup announcement: joint first",
+    "joint": "Two positions finished on exactly the same score, so this debut announcement reads both names together.",
+    "close": "First and second place are within 3 points. One different answer could have swapped them.",
+    "clear": "First place is at least 4 points ahead of second. Your answers pointed one way quite clearly.",
+    "tally": "Answers out of 12 that pointed to this position",
+    "sheet": "Trainee evaluation sheet",
+    "why": "The answers behind this result",
+    "odd": "The answer in a different box",
+    "oddLead": "This one pointed to neither your first nor your second position.",
+    "oddNone": "Nothing landed in another box. All 12 answers pointed to the two positions above.",
+    "memo": "Debut lineup notes",
+    "good": "Ask for this moment",
+    "clash": "Where you might clash",
+    "today": "Try this in the practice room today",
+    "points": "Each answer gives 3 points to one position and 1 point to a neighboring one.",
+    "lead": [
+      "The answers about singing and showing emotion came out in front.",
+      "The answers about gathering people and setting a direction came out in front.",
+      "The answers that show your opinions and taste came out in front.",
+      "The answers that get your body moving came out in front.",
+      "The answers about choosing how you look came out in front.",
+      "The answers about laughing, leaning on people and being at ease came out in front.",
+      "The answers about moving to wherever you are needed came out in front."
+    ],
+    "pair": [
+      "You are close to the singing captain: mid-chorus, you still catch the eye of a member who is losing the beat.",
+      "You open with a melody and finish your point in a rap, like a trainee with two voices in one song.",
+      "You want the choreography and the final note, even when there is no breath left for both.",
+      "Your voice carries the feeling and your face holds it afterward. The ending close-up suits you.",
+      "You sing it with full drama, then come offstage asking, “Was I good?”",
+      "You sing your own part deeply and quietly learn everyone else’s, just in case.",
+      "You say it straight and bring a conclusion too. Meetings get shorter with you in them.",
+      "When explaining stops working, you walk to the front and show the move instead.",
+      "You look after what the team does and how the team looks. Concept meetings need you.",
+      "You take the practice schedule and the snack break equally seriously: a captain nobody is scared of.",
+      "You hand out the jobs, then quietly pick up the one nobody took.",
+      "There is rhythm in how you talk and how you move. Once a beat starts, staying still is hard.",
+      "One lyric and one outfit, and people can already tell your taste. Your concept is settled.",
+      "You deliver a fierce verse and burst out laughing right after. That twist is your charm.",
+      "You keep your own color and can still drop four bars into almost any song.",
+      "You think about the freeze as much as the move. Your fancam would be worth watching.",
+      "When practice drags on, you joke the energy back into the room and start jumping again.",
+      "Your body learns first, and when a gap opens in the formation, you are already in it.",
+      "You choose the angle seriously and then pull a silly face. Your behind-the-scenes shots win.",
+      "From a bright concept to a dark one, you change the outfit and the expression in no time.",
+      "You ask right away, use what you learn right away, and peek into every part."
+    ],
+    "pick": [
+      [
+        "You took the part most people hope someone else will sing. You seem to look forward to the moment your voice stands out.",
+        "You thought about everyone’s turn before your own. Even at karaoke, you end up in the host’s seat.",
+        "You went looking for the part where the words hit. It is a short moment, and you wanted it to sound like you.",
+        "Once the song started, listening was not enough. For you, having fun counts as much as getting it right."
+      ],
+      [
+        "You picked the moment of standing up in front of everyone. Nerves or not, you are drawn to the spot with the microphone.",
+        "You checked whether the team was facing the same way before checking your own share. On rehearsal day, you hold the checklist.",
+        "You treated how it looks as part of the work. That is the person who shapes a team’s first impression.",
+        "You did not fix your job in advance; you looked for the gap. When the formation changes, you find your place fast."
+      ],
+      [
+        "You choose which version of today gets kept. How you are seen is something you like to decide yourself.",
+        "You introduce yourself with songs and words more than with your face. Your taste is your profile.",
+        "You show the comfortable, cute moments, not just the impressive ones. This answer is not trying hard to look cool.",
+        "You care more about the back-and-forth than the post. Even in the comments, you look after people."
+      ],
+      [
+        "Past all the spectacle, you listened for the feeling in a voice. That may be what you would want to give an audience too.",
+        "You watched the center of the moment when everyone hits together. Timing and power lining up is what thrills you.",
+        "You noticed the person linking the parts, not the one with a single big skill. Being good all round looks cool to you.",
+        "You noticed the face that stays with you after one second. You read expression and mood quickly."
+      ],
+      [
+        "Even in a mess, you put things in order first. When the team stalls, you name the next step.",
+        "You did not circle around it to protect the mood. What you think and what you say sit close together.",
+        "You raised your hand and did not tough it out alone. You know how to say “help me.”",
+        "You did not cling to one solution; you changed your own position. You switch roles to fit the scene."
+      ],
+      [
+        "You do not just get photographed; you look for the frame you like. Even one shot gets real effort.",
+        "You chose looking happy over looking impressive. Being playful is how you loosen up in front of a camera.",
+        "Standing still felt like a waste. You leave some movement even in a still photo.",
+        "You chose a photo that keeps a mood over one that keeps a smile. You want a feeling to fit in one frame."
+      ],
+      [
+        "You picked songs where the voice sinks in slowly. You hear the emotion before anything else.",
+        "You picked a hard beat with clear words on top. Music that knows what it wants to say pulls you in.",
+        "You picked songs that move you, literally. Your feet decide whether a track is good.",
+        "You did not settle in one genre. Hand you any song and you would find one thing to like."
+      ],
+      [
+        "Friends think of this name when they need someone to count on. You are the one who writes “OK, 7 o’clock then” in the group chat.",
+        "Friends think of this name when they are choosing clothes. They may well trust your eye enough to ask.",
+        "Friends think of this name when they want to look after someone. You make a heavy room a little lighter.",
+        "Friends think of this name when they want a different opinion. Your own standard comes before the trend."
+      ],
+      [
+        "You chose the skill of turning a feeling into words others can hear. That is a good reason to hand you the mic.",
+        "You chose a body that lasts and remembers. This answer shines on the day you repeat one move ten times.",
+        "You chose getting people to move together over being good alone. It matters most in a room that disagrees.",
+        "You chose how fast you learn over what you already do well. A sudden part change would scare you less."
+      ],
+      [
+        "On a hard day you moved toward people and did not close the door. You count leaning on someone as teamwork.",
+        "You let the hard feeling out as sound. Singing is both your practice and your break.",
+        "You worked it out by turning it into sentences. One of those notes could become the first line of a song.",
+        "You moved your body before going over it again in your head. After a good sweat, talking gets easier for you."
+      ],
+      [
+        "You chose a look where the trend and the match both work. Getting dressed is your first stage of the day.",
+        "You chose clothes with attitude over clothes that are neat. Your outfit talks the way you do.",
+        "You chose bright and easy over dressed up. You may want to look like someone people can talk to.",
+        "You chose what fits the occasion over one signature style. When the concept changes, you would settle in quickly."
+      ],
+      [
+        "You pictured yourself in front of a team, not alone with a trophy. You do not run from a seat that comes with responsibility.",
+        "You chose digging deep into one thing over trying many. You could spend months on a single high note.",
+        "You chose a life on the move over a fixed seat. In a city you have never seen, you would still find a stage.",
+        "You chose a future one job title cannot explain. Having many things you want to do is no reason to cut the list."
+      ]
+    ],
+    "goodTeam": [
+      "You said you volunteer for the presentation, so step forward when starting is scary, like the first greeting at a showcase.",
+      "You said you coordinate the team, so run the meeting on the day nobody agrees on who sings what.",
+      "You said you make the slides look good, so speak first on the day the album photos are chosen.",
+      "You said you take whatever needs doing, so step in on the day someone is missing and the formation changes."
+    ],
+    "goodSkill": [
+      "You also trust how you express things, so the closing words to the fans suit you.",
+      "You also trust your stamina, so counting the beat on the last tired run-through suits you.",
+      "You also trust your persuasion, so going to ask for one more hour in the practice room suits you.",
+      "You also learn fast, so picking up a same-day choreography change and showing the member beside you suits you."
+    ],
+    "clashHard": [
+      "You go straight to a solution, so a member who is still upset may feel the conversation ended too soon.",
+      "You say what you think right away, so a member who is worn out after practice may hear advice as criticism.",
+      "You ask for help early, so you and a member who solves things alone may differ on when to speak up.",
+      "You change roles as you go, so a member who likes duties settled in advance may get confused."
+    ],
+    "clashStress": [
+      "When you want company on a hard day and someone needs quiet, name a time: “Can you sit with me for ten minutes?”",
+      "When you sing it out on a hard day, check whether anyone is trying to rest and look for an empty room first.",
+      "When you go quiet to write on a hard day, people may think you are angry. Leave one line first: “I’ll talk once I’ve sorted it out.”",
+      "When you want to move on a hard day, others may already be worn out. Ask if they need a rest before you call “One more time!”"
+    ],
+    "todo": [
+      "Sing one line of a chorus you love, then ask a listener which word came through best.",
+      "Take four lines of lyrics. Sing them once and speak them once, then mark the line that sounds most like you.",
+      "Step in place while you sing a chorus. The spot where your breath breaks is what to practice next.",
+      "Sing one line in front of a mirror and hold your final expression for three seconds.",
+      "Record one line of a song, send it to a friend you are at ease with, and ask for just one thing they liked.",
+      "Skip the melody you always sing and follow the harmony or backing vocal for one line.",
+      "Cut what you need to say today down to three sentences, then say exactly that to one person.",
+      "Pick four easy moves and teach them to someone only by showing, without a word.",
+      "Decide your group’s concept with one color, one piece of clothing and one word, and show a friend.",
+      "Next time you plan something with friends, open with “What snacks are we getting?”",
+      "Of three things on your list today, ask someone else to do one. It is practice in not filling every gap yourself.",
+      "Put on a beat. Ride it for 30 seconds with words only, then 30 seconds with your body only.",
+      "Write one lyric that introduces you, then pick one piece of clothing that matches it.",
+      "Say hello as a rap with your fiercest face. If you crack up, the show ends there.",
+      "Pick a song from a genre you never play and add four bars of your own.",
+      "Film one move and choose three frozen frames. The freeze you like best is your signature move.",
+      "Add one deliberately silly move to a song you love and dance it to the end.",
+      "Take eight counts of a dance you know and swap left and right.",
+      "Take one photo of your coolest face and one of your silliest, and keep the silly one too.",
+      "Pick one piece of clothing and wear it two ways: everyday and stage.",
+      "Choose one thing you have never tried and ask someone good at it, “How do you do this?”"
+    ]
   }
 }

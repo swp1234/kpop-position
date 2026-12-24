@@ -14,7 +14,7 @@
     "intro": "Test de entretenimiento · no es una audición ni una evaluación oficial de talento.",
     "result": "Este resultado refleja tus 12 respuestas de esta sesión. No es una posición oficial ni una prueba de talento.",
     "spectrum": "Las barras muestran cómo se reparten tus 12 respuestas, no un percentil de la población.",
-    "tieRule": "Si hay empate, tus propias respuestas deciden el orden, sin favorecer ninguna posición."
+    "tieRule": "Si hay empate en el primer puesto, se muestran las dos posiciones. Si empatan tres o más, la combinación de tus respuestas elige dos."
   },
   "intro": {
     "title": "Test de Rol K-POP",
@@ -47,7 +47,7 @@
     "toggle": "Sobre el test de roles de K-POP",
     "heading1": "Cómo funciona",
     "text1": "Cada una de las 12 situaciones suma puntos a siete posiciones: vocalista, líder, rapero, bailarín, visual, maknae y all-rounder.",
-    "tieRule": "Los empates se resuelven a partir de tus respuestas, para no favorecer las primeras opciones.",
+    "tieRule": "Cada respuesta da 3 puntos a una posición y 1 punto a otra cercana. Si hay empate en el primer puesto, se muestran las dos posiciones. Si empatan tres o más, la combinación de tus respuestas elige dos.",
     "heading2": "Qué significa el resultado",
     "text2": "Los papeles reales cambian según el grupo y la generación. Este juego es solo una forma divertida de pensar en el trabajo en equipo y en tu estilo."
   },
@@ -269,5 +269,175 @@
         "line": "Descubre tu yo futuro"
       }
     }
+  },
+  "reading": {
+    "co": "Anuncio del debut: primer puesto compartido",
+    "joint": "Dos posiciones han sacado exactamente los mismos puntos, así que en este anuncio se leen los dos nombres juntos.",
+    "close": "El primer y el segundo puesto están a 3 puntos o menos. Con una sola respuesta distinta, el orden podía cambiar.",
+    "clear": "El primer puesto saca al menos 4 puntos al segundo. Esta vez tus respuestas iban en una dirección bastante clara.",
+    "tally": "Respuestas de 12 que apuntaron a esta posición",
+    "sheet": "Hoja de evaluación",
+    "why": "Las respuestas que dieron este resultado",
+    "odd": "La respuesta que cayó en otra casilla",
+    "oddLead": "Esta no apuntaba ni a tu primera ni a tu segunda posición.",
+    "oddNone": "Ninguna respuesta cayó en otra casilla. Las 12 apuntaron a las dos posiciones de arriba.",
+    "memo": "Notas para el grupo de debut",
+    "good": "Pide este momento",
+    "clash": "Dónde podrían chocar",
+    "today": "Para probar hoy en la sala de ensayo",
+    "points": "Cada respuesta da 3 puntos a una posición y 1 punto a otra cercana.",
+    "lead": [
+      "Las respuestas sobre cantar y expresar emociones quedaron por delante.",
+      "Las respuestas sobre reunir a la gente y marcar el rumbo quedaron por delante.",
+      "Las respuestas que muestran tus ideas y tus gustos quedaron por delante.",
+      "Las respuestas que ponen el cuerpo en marcha quedaron por delante.",
+      "Las respuestas sobre cuidar tu imagen quedaron por delante.",
+      "Las respuestas de reír, apoyarte en alguien y mostrarte sin poses quedaron por delante.",
+      "Las respuestas de ir adonde haces falta quedaron por delante."
+    ],
+    "pair": [
+      "Capitaneas cantando: en pleno estribillo, si alguien pierde el ritmo, le lanzas una mirada para ayudar.",
+      "Abres con la melodía y rematas lo que piensas con el rap. En una misma canción caben tus dos voces.",
+      "Aunque la coreografía te deje sin aire, no quieres soltar la última nota. Quieres las dos cosas.",
+      "La voz pone la emoción y la cara la sostiene. El primer plano final te sienta bien.",
+      "En el escenario cantas con toda el alma y, al bajar, preguntas: «¿Lo hice bien?».",
+      "Cantas tu parte a fondo y te aprendes en secreto la de los demás, por si acaso.",
+      "Hablas sin rodeos y además traes una conclusión. Contigo las reuniones duran menos.",
+      "Cuando explicar no basta, te pones delante y enseñas el paso con el cuerpo.",
+      "Cuidas lo que hace el grupo y cómo se ve. En la reunión de concepto haces falta.",
+      "Te tomas igual de en serio el horario y la hora de la merienda: mandas sin dar miedo.",
+      "Repartes las tareas y te quedas, sin decir nada, con la que nadie quiso.",
+      "Hay ritmo en cómo hablas y en cómo te mueves. Si suena una base, cuesta que te quedes en tu sitio.",
+      "Una frase tuya y una prenda tuya ya muestran el mismo gusto. Tu concepto está claro.",
+      "Sueltas un verso feroz y enseguida te da la risa. Ese contraste es tu gracia.",
+      "Mantienes tu color y aun así puedes meter cuatro compases en casi cualquier canción.",
+      "Piensas en la pausa tanto como en el paso. Tu cámara individual daría que hablar.",
+      "Cuando el ensayo se alarga, devuelves la energía con una broma y vuelves a saltar.",
+      "Tu cuerpo aprende primero y, si se abre un hueco en la formación, ya estás ahí.",
+      "Eliges el ángulo en serio y luego pones una cara divertida. Tus fotos entre bastidores ganan.",
+      "Del concepto fresco al oscuro, cambias de ropa y de expresión en un momento.",
+      "Preguntas enseguida, usas enseguida lo que aprendes y te asomas a todas las partes."
+    ],
+    "pick": [
+      [
+        "Tomaste la parte que casi todos esperan que cante otro. Parece que te gusta el momento en que se oye tu voz.",
+        "Pensaste en el turno de todos antes que en el tuyo. Hasta en el karaoke acabas presentando.",
+        "Buscaste la parte donde las palabras pegan. Es un momento corto y querías que sonara a ti.",
+        "Empezó la canción y escuchar no bastaba. Para ti, pasarlo bien cuenta tanto como hacerlo bien."
+      ],
+      [
+        "Elegiste el momento de ponerte delante de todos. Con nervios o sin ellos, te atrae el sitio del micrófono.",
+        "Miraste si el grupo iba hacia el mismo lado antes de mirar tu parte. El día del ensayo general, la lista la llevas tú.",
+        "Trataste el aspecto como parte del trabajo. De ahí sale la primera impresión de un grupo.",
+        "No fijaste tu tarea de antemano: buscaste el hueco. Si cambia la formación, encuentras tu sitio pronto."
+      ],
+      [
+        "Eliges qué versión de hoy se queda. También te gusta decidir cómo te ven.",
+        "Te presentas con canciones y palabras más que con la cara. Tu gusto es tu perfil.",
+        "Enseñas los momentos cómodos y tiernos, no solo los espectaculares. Esta respuesta no se esfuerza en impresionar.",
+        "Te importa más el ir y venir que la publicación. Hasta en los comentarios cuidas a la gente."
+      ],
+      [
+        "Entre tanto espectáculo, buscaste la emoción de una voz. Puede que eso sea lo que tú querrías dar al público.",
+        "Miraste el centro del instante en que todos coinciden. Te emociona que el ritmo y la fuerza encajen.",
+        "Te fijaste en quien une las partes, no en quien destaca por una sola cosa. Que alguien sepa de todo te parece admirable.",
+        "Te fijaste en la cara que se recuerda con un segundo. Lees rápido las expresiones y el ambiente."
+      ],
+      [
+        "Incluso en pleno lío, primero pusiste orden. Cuando el grupo se para, dices cuál es el siguiente paso.",
+        "No diste rodeos para cuidar el ambiente. Lo que piensas y lo que dices están muy cerca.",
+        "Levantaste la mano en vez de aguantar a solas. Sabes decir «ayúdame».",
+        "No te aferraste a una solución: cambiaste tú de sitio. Cambias de papel según la escena."
+      ],
+      [
+        "No solo te hacen la foto: buscas el encuadre que te gusta. Hasta una sola imagen merece tu esfuerzo.",
+        "Preferiste verte feliz a verte imponente. Bromear es tu forma de soltarte ante la cámara.",
+        "Quedarte sin moverte te sabía a poco. Hasta en una foto fija dejas algo de movimiento.",
+        "Preferiste una foto con atmósfera a una con sonrisa. Quieres que una emoción quepa en una imagen."
+      ],
+      [
+        "Elegiste canciones en las que la voz va calando poco a poco. Lo primero que oyes es la emoción.",
+        "Elegiste una base fuerte con palabras claras encima. Te atrae la música que sabe lo que quiere decir.",
+        "Elegiste canciones que te mueven, literalmente. Tus pies deciden si un tema es bueno.",
+        "No te quedaste en un solo género. Te den la canción que te den, le encontrarías algo bueno."
+      ],
+      [
+        "Tus amigos piensan en este apodo cuando buscan en quién confiar. En el chat, tú escribes «pues a las siete».",
+        "Tus amigos piensan en este apodo cuando eligen ropa. Quizá se fían de tu ojo y por eso preguntan.",
+        "Tus amigos piensan en este apodo cuando quieren mimar a alguien. Aligeras un poco los ratos pesados.",
+        "Tus amigos piensan en este apodo cuando buscan otra opinión. Tu criterio va antes que la moda."
+      ],
+      [
+        "Elegiste convertir lo que sientes en palabras que otros oyen. Buen motivo para darte el micrófono.",
+        "Elegiste un cuerpo que aguanta y recuerda. Esta respuesta brilla el día en que se repite un paso diez veces.",
+        "Elegiste mover a los demás por encima de hacerlo bien a solas. Sirve mucho en una sala que no se pone de acuerdo.",
+        "Elegiste lo rápido que aprendes por encima de lo que ya dominas. Un cambio de última hora te asustaría menos."
+      ],
+      [
+        "En un día difícil fuiste hacia la gente en vez de cerrar la puerta. Para ti, apoyarse también es trabajo en equipo.",
+        "No te guardaste lo difícil: lo sacaste con la voz. Cantar es tu ensayo y también tu descanso.",
+        "Lo fuiste soltando frase a frase. Alguna de esas notas podría ser el primer verso de una canción.",
+        "Moviste el cuerpo antes de seguir dándole vueltas. Después de sudar, te cuesta menos hablar."
+      ],
+      [
+        "Elegiste un look donde encajan la moda y la combinación. Vestirte es tu primer escenario del día.",
+        "Preferiste ropa con actitud a ropa formal. Tu ropa habla como tú.",
+        "Preferiste lo alegre y cómodo a lo muy arreglado. Tal vez quieres que sea fácil acercarse a ti.",
+        "Preferiste lo que pide la ocasión a un estilo fijo. Si cambia el concepto, te adaptarías pronto."
+      ],
+      [
+        "Te imaginaste al frente de un grupo, no a solas con un premio. No huyes de un puesto con responsabilidad.",
+        "Preferiste profundizar en una cosa a probar muchas. Podrías dedicar meses a una sola nota alta.",
+        "Preferiste una vida en movimiento a un sitio fijo. En una ciudad nueva también encontrarías un escenario.",
+        "Elegiste un futuro que no cabe en un solo cargo. Querer hacer muchas cosas no te obliga a recortar la lista."
+      ]
+    ],
+    "goodTeam": [
+      "Dijiste que te ofreces para la presentación: da el paso cuando empezar impone, como en el primer saludo de un showcase.",
+      "Dijiste que coordinas al grupo: lleva la reunión el día en que nadie se pone de acuerdo con el reparto de partes.",
+      "Dijiste que haces un material bonito: habla primero el día de elegir las fotos del álbum.",
+      "Dijiste que haces lo que falte: entra tú el día en que falta alguien y cambia la formación."
+    ],
+    "goodSkill": [
+      "También confías en cómo te expresas, así que las palabras finales para los fans te van bien.",
+      "También confías en tu resistencia, así que marcar el ritmo en la última pasada, ya sin fuerzas, te va bien.",
+      "También confías en tu capacidad de convencer, así que ir a pedir una hora más de sala te va bien.",
+      "También aprendes rápido, así que pillar un cambio de última hora y enseñárselo a quien tienes al lado te va bien."
+    ],
+    "clashHard": [
+      "Vas directo a la solución, y a quien sigue con el disgusto le puede parecer que la charla terminó demasiado pronto.",
+      "Dices enseguida lo que piensas, y quien acaba de ensayar sin fuerzas puede oír una crítica donde había un consejo.",
+      "Pides ayuda pronto, y con quien prefiere resolverlo a solas puede que no coincidan en cuándo hablar.",
+      "Cambias de papel sobre la marcha, y quien quiere las tareas fijadas de antemano puede perderse."
+    ],
+    "clashStress": [
+      "Si en un día difícil buscas compañía y la otra persona quiere calma, pon un tiempo: «¿Te quedas conmigo diez minutos?».",
+      "Si en un día difícil te desahogas cantando, mira antes si alguien intenta descansar y busca una sala vacía.",
+      "Si en un día difícil callas para escribir, pueden pensar que hay enfado. Deja antes una frase: «Lo ordeno y te cuento».",
+      "Si en un día difícil necesitas moverte, quizá los demás ya no puedan más. Antes de decir «¡otra vez!», pregunta si quieren parar."
+    ],
+    "todo": [
+      "Canta una línea de un estribillo que te guste y pregunta a quien escuche qué palabra se oyó mejor.",
+      "Toma cuatro versos: cántalos una vez y dilos otra como si hablaras. Marca el que más suene a ti.",
+      "Marca pasos en el sitio mientras cantas un estribillo. Donde se corte el aire está lo próximo que practicar.",
+      "Canta una frase ante el espejo y mantén la expresión final durante tres segundos.",
+      "Graba una frase cantada, mándala a alguien de confianza y pide que te diga solo una cosa que le gustó.",
+      "Deja la melodía de siempre y sigue la segunda voz o los coros durante una línea.",
+      "Reduce a tres frases lo que hoy necesitas decir y díselo tal cual a una persona.",
+      "Elige cuatro pasos fáciles y enséñaselos a alguien solo con gestos, sin hablar.",
+      "Define el concepto de tu grupo con un color, una prenda y una palabra, y enséñaselo a alguien.",
+      "La próxima vez que planees algo con amigos, empieza por «¿qué vamos a picar?».",
+      "De tres tareas de hoy, pide a alguien que haga una. Es un ensayo para no llenar tú todos los huecos.",
+      "Pon una base: 30 segundos solo con palabras y 30 segundos solo con el cuerpo.",
+      "Escribe un verso que te presente y elige una prenda que vaya con él.",
+      "Saluda rapeando con tu cara más feroz. Si te da la risa, ahí termina el show.",
+      "Elige una canción de un género que nunca pones y añádele cuatro compases tuyos.",
+      "Graba un paso y elige tres fotogramas quietos. La pausa que más te guste es tu paso estrella.",
+      "Mete a propósito un paso gracioso en una canción que te guste y báilala hasta el final.",
+      "Toma ocho tiempos de un baile que ya sepas y cambia la izquierda por la derecha.",
+      "Hazte una foto con tu mejor cara y otra con la más divertida, y no borres la divertida.",
+      "Elige una prenda y póntela de dos maneras: para diario y para el escenario.",
+      "Elige algo que nunca hayas hecho y pregunta a alguien que lo haga bien: «¿Cómo se hace esto?»."
+    ]
   }
 }

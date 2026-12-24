@@ -5,13 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <title>K-POP Role Quiz - Playful 12-Question Test | DopaBrain</title>
+    <title>K-POP Position Test - What&#39;s Your Idol Role? | DopaBrain</title>
     <script src="/portal/js/ad-loader.js"></script>
     <meta name="description" content="Take a playful 12-question K-POP role quiz and compare your answer scores across seven role labels. For entertainment only; not an official role, personality test, or talent assessment.">
     <meta name="dateModified" content="2026-12-25">
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="K-POP Role Quiz - Playful 12-Question Test | DopaBrain">
+    <meta property="og:title" content="K-POP Position Test - What&#39;s Your Idol Role? | DopaBrain">
     <meta property="og:description" content="A just-for-fun K-POP role result based on your 12 answers. Role labels vary and this is not an official or talent assessment.">
     <meta property="og:url" content="https://dopabrain.com/kpop-position/">
     <meta property="og:image" content="https://dopabrain.com/portal/img/og/kpop-position.png">
@@ -30,7 +30,7 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="K-POP Role Quiz - Playful 12-Question Test">
+    <meta name="twitter:title" content="K-POP Position Test - What&#39;s Your Idol Role?">
     <meta name="twitter:description" content="Compare seven playful role scores from 12 answers. Entertainment only, not an official role or talent assessment.">
     <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/kpop-position.png">
     <meta name="twitter:site" content="@dopabrain">
@@ -40,7 +40,7 @@
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      "name": "K-POP Role Quiz",
+      "name": "K-POP Position Test",
       "description": "A playful 12-question entertainment quiz that compares answer scores across seven K-POP-inspired role labels. It is not an official role, personality test, or talent assessment.",
       "url": "https://dopabrain.com/kpop-position/",
       "image": "https://dopabrain.com/portal/img/og/kpop-position.png",
@@ -98,7 +98,7 @@
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://dopabrain.com/" },
             { "@type": "ListItem", "position": 2, "name": "Tests", "item": "https://dopabrain.com/portal/" },
             { "@type": "ListItem", "position": 3, "name": "K-Pop Tests", "item": "https://dopabrain.com/portal/" },
-            { "@type": "ListItem", "position": 4, "name": "K-POP Role Quiz", "item": "https://dopabrain.com/kpop-position/" }
+            { "@type": "ListItem", "position": 4, "name": "K-POP Position Test", "item": "https://dopabrain.com/kpop-position/" }
         ]
     }
     </script>
@@ -158,16 +158,16 @@
     <link rel="apple-touch-icon" href="icon-192.svg">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="css/style.css?v=20261225">
+    <link rel="stylesheet" href="css/style.css?v=20261225b">
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
     <!-- Preload critical resources -->
-    <link rel="preload" href="css/style.css?v=20261225" as="style">
+    <link rel="preload" href="css/style.css?v=20261225b" as="style">
     <!-- Prefetch app scripts -->
     <link rel="prefetch" href="js/data.js">
     <link rel="prefetch" href="js/app.js">
 
     <!-- i18n -->
-    <script src="js/i18n.js?v=20261225" defer></script>
+    <script src="js/i18n.js?v=20261225b" defer></script>
 
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
@@ -218,7 +218,7 @@
     <div id="intro-screen" class="screen active">
         <div class="intro-container dx-intro">
             <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/persona/kpop-position.svg" alt="" width="240" height="180"></div>
-            <h1 class="intro-title" data-i18n="intro.title">K-POP Role Quiz</h1>
+            <h1 class="intro-title" data-i18n="intro.title">K-POP Position Test</h1>
             <p class="intro-subtitle" data-i18n="intro.subtitle">Which K-POP idol position fits your vibe best?</p>
             <button id="btn-start" class="btn-start" type="button" data-i18n="intro.startBtn">Find My Position - Free</button>
             <div class="intro-meta">
@@ -243,15 +243,42 @@
     <div id="result-screen" class="screen">
         <article class="panel result-top">
             <div id="hero-picture" class="hero-picture" aria-hidden="true"></div>
-            <p id="result-subtitle" class="result-kicker" data-i18n="result.subtitle">Your best matching idol position</p>
+            <p id="result-subtitle" class="result-kicker">Your best matching idol position</p>
             <h2 id="result-title" class="result-title-text" tabindex="-1"></h2>
-            <p id="result-desc" class="result-desc"></p>
+            <div data-answer-reading>
+                <p id="result-opening" class="result-opening"></p>
+                <p id="result-desc" class="result-desc"></p>
+                <p class="small" data-i18n="reading.tally">Answers out of 12 that pointed to this position</p>
+                <ul id="result-tally" class="tally"></ul>
+                <p id="result-gap" class="small"></p>
+            </div>
             <div class="actions">
                 <button id="btn-share" class="btn-main" type="button" data-i18n="v2.send">Send the test to friends</button>
                 <button id="btn-save-image" class="btn-soft" type="button" data-i18n="v2.save">Save as a picture</button>
             </div>
             <p id="share-feedback" class="share-feedback" role="status"></p>
         </article>
+
+        <section class="panel" data-answer-reading>
+            <h2 data-i18n="reading.sheet">Trainee evaluation sheet</h2>
+            <h3 data-i18n="reading.why">The answers behind this result</h3>
+            <div id="evidence-list" class="answer-list"></div>
+            <h3 data-i18n="reading.odd">The answer in a different box</h3>
+            <p id="odd-lead"></p>
+            <div id="odd-card" class="answer-list"></div>
+        </section>
+
+        <section class="panel" data-answer-reading>
+            <h2 data-i18n="reading.memo">Debut lineup notes</h2>
+            <h3 data-i18n="reading.good">Ask for this moment</h3>
+            <p id="memo-good"></p>
+            <h3 data-i18n="reading.clash">Where you might clash</h3>
+            <p id="memo-clash"></p>
+            <div class="today">
+                <h3 data-i18n="reading.today">Try this in the practice room today</h3>
+                <p id="memo-today"></p>
+            </div>
+        </section>
 
         <section class="panel">
             <h2 id="team-title" data-i18n="v2.team">Build your group</h2>
@@ -265,6 +292,7 @@
         <section class="panel">
             <h2 data-i18n="v2.bars">How your 12 answers add up</h2>
             <div id="spectrum-bars" class="bars"></div>
+            <p class="small" data-i18n="reading.points">Each answer gives 3 points to one position and 1 point to a neighboring one.</p>
             <p class="small" data-i18n="boundary.spectrum">These bars show the relative distribution of your 12 answers, not general population percentiles.</p>
         </section>
 
@@ -280,7 +308,7 @@
         <button id="btn-retry" class="btn-soft wide" type="button" data-i18n="result.retryBtn">Try Again</button>
         <div class="panel limits">
             <p data-i18n="boundary.result">This result reflects your 12 answer choices in this session. It is not an official K-POP role assignment or talent test.</p>
-            <p data-i18n="boundary.tieRule">Ties are resolved fairly via a deterministic answer hash to prevent position bias.</p>
+            <p data-i18n="boundary.tieRule">If first place is tied, both positions are shown. With three or more tied, your combination of answers picks the two.</p>
         </div>
             <section class="curated-resources-card" aria-label="Curated reading resources">
                 <p class="curated-resources-kicker" data-i18n="curated.kicker">CURATED READING</p>
@@ -310,11 +338,11 @@
     <section class="about-section collapsible-section" id="about-section">
       <!-- Method & Boundaries -->
       <details class="about-details" open>
-        <summary data-i18n="about.toggle">About the K-POP Role Quiz</summary>
+        <summary data-i18n="about.toggle">About the K-POP Position Test</summary>
         <div class="about-content">
           <h2 data-i18n="about.heading1">How this quiz works</h2>
           <p data-i18n="about.text1">Each of the 12 scenarios adds weighted points toward seven archetypal K-POP positions: Vocal, Leader, Rapper, Dancer, Visual, Maknae, and All-Rounder.</p>
-          <p data-i18n="about.tieRule">Ties are resolved deterministically using an answer sequence hash to avoid favoring early options.</p>
+          <p data-i18n="about.tieRule">Each answer gives 3 points to one position and 1 point to a neighboring one. If first place is tied, both positions are shown. With three or more tied, your combination of answers picks the two.</p>
           <h2 data-i18n="about.heading2">What this result means</h2>
           <p data-i18n="about.text2">Real K-POP group dynamics evolve across generations. This game is an entertaining reflection designed to celebrate group teamwork and individuality.</p>
         </div>
@@ -392,8 +420,8 @@
         </a>
     </footer>
 
-    <script src="js/data.js?v=20261225" defer></script>
-    <script src="js/stage.js?v=20261225" defer></script>
-    <script src="js/app.js?v=20261225" defer></script>
+    <script src="js/data.js?v=20261225b" defer></script>
+    <script src="js/stage.js?v=20261225b" defer></script>
+    <script src="js/app.js?v=20261225b" defer></script>
 </body>
 </html>

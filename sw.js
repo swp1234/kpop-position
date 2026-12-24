@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kpop-position-v16-group-stage';
+const CACHE_NAME = 'kpop-position-v17-answer-reading';
 const ASSETS = [
     './',
     './index.html',
@@ -23,14 +23,22 @@ const ASSETS = [
     './icon-192.svg',
     './icon-512.svg'
 ];
+// The theme and the start picture live in the portal. They are cached too, but a missing one must not block the install.
+const SHARED = [
+    '/portal/css/theme-d.css',
+    '/portal/css/domains.css',
+    '/portal/css/blog-monetization.css',
+    '/portal/img/domains/persona/kpop-position.svg'
+];
 const STATIC_PATHS = new Set(
-    ASSETS.map(asset => new URL(asset, self.registration.scope).pathname)
+    [...ASSETS, ...SHARED].map(asset => new URL(asset, self.registration.scope).pathname)
 );
 
 self.addEventListener('install', event => {
     event.waitUntil((async () => {
         const cache = await caches.open(CACHE_NAME);
         await cache.addAll(ASSETS);
+        await Promise.all(SHARED.map(asset => cache.add(asset).catch(() => undefined)));
         await self.skipWaiting();
     })());
 });
