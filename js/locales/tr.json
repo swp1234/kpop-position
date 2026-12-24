@@ -22,24 +22,11 @@
     "meta1": "12 soru",
     "meta2": "Yaklaşık 2 dakika",
     "meta3": "7 pozisyon",
-    "startBtn": "Rolünü Keşfet - Ücretsiz",
-    "previewLabel": "Q1.",
-    "previewQuestion": "Arkadaşlarınla karaokeye gidince ne yaparsın?",
-    "microCopy": "Yaklaşık 2 dakika · Paylaşılabilir sonuç"
-  },
-  "loading": {
-    "text": "Puanların hesaplanıyor…"
+    "startBtn": "Rolünü Keşfet - Ücretsiz"
   },
   "result": {
-    "playfulHeading": "🎤 K-POP rolün",
-    "spectrumHeading": "📊 Pozisyonlara göre dağılım",
     "subtitle": "Sana en uygun pozisyon",
-    "descriptionTemplate": "Yanıtların bu testte en yüksek puanı “{type}” pozisyonuna verdi.",
-    "roleLabel": "K-POP rol analizi",
-    "shareBtn": "📤 Sonucu paylaş",
-    "saveImageBtn": "📸 Sonuç kartını kaydet",
-    "retryBtn": "🔄 Tekrar dene",
-    "relatedTests": "🧪 Önerilen testler"
+    "retryBtn": "Tekrar dene"
   },
   "relatedTests": {
     "animalPersonality": "Hayvan Kişiliği",
@@ -53,26 +40,8 @@
     "roleRoster": "K-pop Grup Rol Planlayıcı"
   },
   "share": {
-    "title": "Sonucunu paylaş",
-    "subtitle": "K-POP pozisyonunu arkadaşlarınla karşılaştır 🎤",
-    "nativeShare": "📤 Bu cihazdan paylaş",
-    "shareClose": "Paylaşım penceresini kapat",
-    "twitter": "𝕏 / Twitter",
-    "facebook": "Facebook",
-    "copyForKakao": "KakaoTalk için kopyala",
-    "copyLink": "Copy Link",
-    "copied": "Kopyalandı! 🎤",
-    "copyUnavailable": "Panoya erişilemiyor.",
-    "shareUnavailable": "Paylaşım iptal edildi veya kullanılamıyor.",
-    "compareWith": "🤝 Sonuçları arkadaşlarınla karşılaştır",
-    "inviteText": "K-POP rolüm {type}! {emoji} Sen de kendininkini bul 👇",
-    "or": "or"
-  },
-  "engage": {
-    "result1": "Main Vocal — Tiz notalar ve duygu",
-    "result2": "Main Dancer — Koreografinin merkezi",
-    "result3": "Visual — Unutulmayan bir duruş",
-    "result4": "All-Rounder — Şarkı, rap ve dans"
+    "copied": "Kopyalandı!",
+    "copyUnavailable": "Panoya erişilemiyor."
   },
   "about": {
     "toggle": "K-POP Rol Testi hakkında",
@@ -114,13 +83,6 @@
     "questionAnnouncement": "Soru {current}/{total}: {question}",
     "resultAnnouncement": "Sonuç: {type}. {detail}"
   },
-  "canvas": {
-    "topLabel": "K-POP POZİSYONUM",
-    "boundary1": "12 duruma verilen yanıtlara göre",
-    "boundary2": "Resmi seçme veya değerlendirme değildir",
-    "cta": "Pozisyonunu bul 👇",
-    "hashtags": "#KPOPRolü #IdolTesti #DopaBrain"
-  },
   "game": {
     "back": "DopaBrain Home"
   },
@@ -134,5 +96,178 @@
     "book2Author": "Stephan Lee · İdol Stajyer Hikayesi",
     "cta": "Kitabı Gör",
     "disclosure": "Bazı harici kitap bağlantıları size ek maliyet çıkarmadan küçük bir satış ortaklığı komisyonu kazandırabilir."
+  },
+  "quiz": [
+    {
+      "q": "Arkadaşlarınla karaokeye gidince ne yaparsın?",
+      "a": [
+        "Mikrofonu alır, tiz notaları güvenle söylerim",
+        "Şarkı sırasını ayarlar, ortamı canlandırırım",
+        "Bir rap bölümü bulup havalı söylerim",
+        "Koreografi ekler, dans ederim"
+      ]
+    },
+    {
+      "q": "Bir ekip işinde rolün ne olur?",
+      "a": [
+        "Son sunuma gönüllü olur, iyice çalışırım",
+        "Herkesi aynı yöne götürürüm",
+        "Göze güzel gelen, özenli bir sunum hazırlarım",
+        "Ne eksikse onu yapar, çabuk uyum sağlarım"
+      ]
+    },
+    {
+      "q": "Sosyal medyada nasılsın?",
+      "a": [
+        "Sık sık selfie ve günün kombinini paylaşırım",
+        "Sevdiğim şarkıları ve duygulu yazıları paylaşırım",
+        "Sevimli anları ve yemekleri paylaşırım",
+        "Bol bol yanıt verir, sohbeti sürdürürüm"
+      ]
+    },
+    {
+      "q": "Konserde en çok hangi üye dikkatini çeker?",
+      "a": [
+        "Canlı söylerken duygulandıran vokalist",
+        "Uyumlu dansın merkezindeki dansçı",
+        "Hem söyleyen hem dans eden çok yönlü üye",
+        "Kameraya her çıktığında akılda kalan üye"
+      ]
+    },
+    {
+      "q": "Zor bir durumda ne yaparsın?",
+      "a": [
+        "Durumu toparlar, sonraki adımı öneririm",
+        "Düşündüğümü açıkça söylerim",
+        "Güvendiğim birinden yardım isterim",
+        "Esnek davranır, gereken rolü üstlenirim"
+      ]
+    },
+    {
+      "q": "Fotoğrafın çekilirken ne yaparsın?",
+      "a": [
+        "İçime sinene kadar açı ve poz denerim",
+        "Neşeyle V işareti yaparım",
+        "Hareketli bir poz veririm",
+        "Ciddi bir yüzle sanatçı gibi çektiririm"
+      ]
+    },
+    {
+      "q": "En çok hangi müziği seversin?",
+      "a": [
+        "Duygusal balad ya da R&B",
+        "Ritmi güçlü hip-hop ya da rap",
+        "Yerimde durdurmayan EDM ya da dans pop",
+        "Tür ayırmadan hepsini"
+      ]
+    },
+    {
+      "q": "Arkadaşların sana hangi lakabı takardı?",
+      "a": [
+        "Kaptan, başkan, güvenilen kişi",
+        "Stil uzmanı",
+        "Grubun neşeli küçüğü",
+        "Kendi tarzı olan havalı kişi"
+      ]
+    },
+    {
+      "q": "Hangi yeteneğine en çok güvenirsin?",
+      "a": [
+        "Duyguyu anlatmak ve topluluk önünde konuşmak",
+        "Dayanıklılık ve beden uyumu",
+        "İnsanları ikna edip bir araya getirmek",
+        "Çabuk öğrenmek ve uyum sağlamak"
+      ]
+    },
+    {
+      "q": "Stresliyken sana ne iyi gelir?",
+      "a": [
+        "Güvendiğim birinden teselli bulmak",
+        "Duygum geçene kadar şarkı söylemek",
+        "Yazarak düşüncelerimi toplamak",
+        "Spor ya da dansla enerjimi atmak"
+      ]
+    },
+    {
+      "q": "Giyim tarzını en iyi hangisi anlatır?",
+      "a": [
+        "Modaya uygun ve özenli",
+        "Hip-hop esintili sokak stili",
+        "Renkli, sevimli ve rahat",
+        "Çok yönlü, ortama göre giyinirim"
+      ]
+    },
+    {
+      "q": "On yıl sonra kendini nasıl görüyorsun?",
+      "a": [
+        "Bir ekibi ya da kurumu yönetirken",
+        "Alanımda uzman olarak",
+        "Dünyayı özgürce gezen bir sanatçı olarak",
+        "Birkaç alanda birden çalışırken"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "name": "Ana vokal",
+      "text": "Duyguyu sesine koyarsın. Nakarattaki tiz nota gelince bütün salon seni dinler."
+    },
+    {
+      "name": "Lider",
+      "text": "Herkesin hâlini görürsün. Sahneden önceki son “hazır mıyız?” hep senden gelir."
+    },
+    {
+      "name": "Ana rapçi",
+      "text": "Düşündüğünü açıkça söylersin. Senin bölümün başlayınca şarkının ritmi değişir."
+    },
+    {
+      "name": "Ana dansçı",
+      "text": "Bedeninle konuşursun. Dans bölümünde bütün gözler seni izler."
+    },
+    {
+      "name": "Visual",
+      "text": "Akılda kalmayı bilirsin. Kamera sana bir saniye döner, o kare kapak olur."
+    },
+    {
+      "name": "Maknae (en küçük)",
+      "text": "Ortamı hafifletirsin. Grup yorulunca herkes önce senin gülüşüne bakar."
+    },
+    {
+      "name": "All-rounder",
+      "text": "Nerede eksik varsa oraya gidersin. Şarkı, dans, rap: sen olmayınca sahnede boşluk kalır."
+    }
+  ],
+  "v2": {
+    "back": "Önceki soru",
+    "bars": "12 yanıtının puanı",
+    "team": "Kendi grubunu kur",
+    "lead": "Arkadaşlarının rolüne dokun, sahneye gelsinler. Çıkarmak için sahnedeki kişiye dokun.",
+    "you": "Sen",
+    "open": "Eksik olan: {roles}",
+    "full": "Yedi rol de tamam. Çıkış yapmaya hazırsınız!",
+    "send": "Testi arkadaşlarına gönder",
+    "save": "Resim olarak kaydet",
+    "hold": "Kaydetmek için resme basılı tut.",
+    "close": "Kapat",
+    "next": "Sırada bunlardan biri olsun",
+    "share": "K-POP rol testi: çıkış yapsaydın grupta rolün ne olurdu?",
+    "tests": {
+      "animal": {
+        "name": "Hayvan Kişilik Testi",
+        "line": "İç hayvanınızı bulun"
+      },
+      "city": {
+        "name": "MBTI Şehir Testi",
+        "line": "Hangi şehir MBTI'ne uyuyor?"
+      },
+      "stress": {
+        "name": "Stres Seviyesi Kontrolü",
+        "line": "Stres seviyenizi ölçün"
+      },
+      "future": {
+        "name": "10 Yıl Sonra",
+        "line": "Gelecek öz-arketipi keşfedin"
+      }
+    }
   }
 }

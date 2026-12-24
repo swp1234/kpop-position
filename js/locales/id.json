@@ -22,24 +22,11 @@
     "meta1": "12 pertanyaan",
     "meta2": "Sekitar 2 menit",
     "meta3": "7 posisi",
-    "startBtn": "Temukan Posisimu - Gratis",
-    "previewLabel": "Q1.",
-    "previewQuestion": "Saat karaoke bersama teman, apa yang kamu lakukan?",
-    "microCopy": "Sekitar 2 menit · Hasil bisa dibagikan"
-  },
-  "loading": {
-    "text": "Menghitung skor posisimu…"
+    "startBtn": "Temukan Posisimu - Gratis"
   },
   "result": {
-    "playfulHeading": "🎤 Peran K-POP kamu",
-    "spectrumHeading": "📊 Sebaran skor tiap posisi",
     "subtitle": "Posisi yang paling cocok denganmu",
-    "descriptionTemplate": "Jawabanmu memberi skor tertinggi pada posisi “{type}” di kuis ini.",
-    "roleLabel": "Analisis peran K-POP",
-    "shareBtn": "📤 Bagikan hasil",
-    "saveImageBtn": "📸 Simpan kartu hasil",
-    "retryBtn": "🔄 Ulangi kuis",
-    "relatedTests": "🧪 Tes lainnya"
+    "retryBtn": "Ulangi kuis"
   },
   "relatedTests": {
     "animalPersonality": "Kepribadian Hewan",
@@ -53,26 +40,8 @@
     "roleRoster": "Perencana Posisi Grup K-pop"
   },
   "share": {
-    "title": "Bagikan hasilmu",
-    "subtitle": "Bandingkan posisi K-POP kamu dengan teman 🎤",
-    "nativeShare": "📤 Bagikan dari perangkat ini",
-    "shareClose": "Tutup jendela berbagi",
-    "twitter": "𝕏 / Twitter",
-    "facebook": "Facebook",
-    "copyForKakao": "Salin untuk KakaoTalk",
-    "copyLink": "Copy Link",
-    "copied": "Sudah disalin! 🎤",
-    "copyUnavailable": "Papan klip tidak bisa diakses.",
-    "shareUnavailable": "Berbagi dibatalkan atau tidak tersedia.",
-    "compareWith": "🤝 Bandingkan hasil dengan teman",
-    "inviteText": "Peran K-POP aku {type}! {emoji} Cari tahu peranmu 👇",
-    "or": "or"
-  },
-  "engage": {
-    "result1": "Main Vocal — Nada tinggi dan penuh emosi",
-    "result2": "Main Dancer — Pusat koreografi panggung",
-    "result3": "Visual — Kehadiran yang sulit dilupakan",
-    "result4": "All-Rounder — Bisa menyanyi, rap, dan menari"
+    "copied": "Sudah disalin!",
+    "copyUnavailable": "Papan klip tidak bisa diakses."
   },
   "about": {
     "toggle": "Tentang Kuis Peran K-POP",
@@ -114,13 +83,6 @@
     "questionAnnouncement": "Pertanyaan {current} dari {total}: {question}",
     "resultAnnouncement": "Hasil: {type}. {detail}"
   },
-  "canvas": {
-    "topLabel": "POSISI K-POP AKU",
-    "boundary1": "Berdasarkan 12 jawaban situasi",
-    "boundary2": "Bukan audisi atau penilaian resmi",
-    "cta": "Temukan posisimu 👇",
-    "hashtags": "#PeranKPOP #KuisIdol #DopaBrain"
-  },
   "game": {
     "back": "DopaBrain Home"
   },
@@ -134,5 +96,178 @@
     "book2Author": "Stephan Lee · Kisah Dunia Trainee",
     "cta": "Lihat Buku",
     "disclosure": "Beberapa tautan toko buku eksternal dapat menghasilkan komisi afiliasi kecil tanpa biaya tambahan."
+  },
+  "quiz": [
+    {
+      "q": "Saat karaoke bersama teman, apa yang kamu lakukan?",
+      "a": [
+        "Ambil mikrofon dan percaya diri di nada tinggi",
+        "Mengatur urutan lagu dan menghidupkan suasana",
+        "Mencari bagian rap dan membawakannya dengan gaya",
+        "Menambah koreografi dan ikut menari"
+      ]
+    },
+    {
+      "q": "Apa peranmu dalam kerja kelompok?",
+      "a": [
+        "Mengajukan diri untuk presentasi akhir dan berlatih serius",
+        "Mengoordinasi semua orang agar searah",
+        "Membuat materi yang indah dan rapi",
+        "Mengerjakan apa pun yang kurang dan cepat beradaptasi"
+      ]
+    },
+    {
+      "q": "Seperti apa kamu di media sosial?",
+      "a": [
+        "Sering mengunggah selfie dan gaya hari ini",
+        "Membagikan lagu favorit dan tulisan penuh rasa",
+        "Mengunggah keseharian lucu dan makanan",
+        "Rajin membalas dan menjaga obrolan"
+      ]
+    },
+    {
+      "q": "Saat menonton konser, anggota mana yang paling menarik matamu?",
+      "a": [
+        "Vokalis yang menyentuh hati saat bernyanyi langsung",
+        "Penari di pusat koreografi yang kompak",
+        "Anggota serbabisa yang bernyanyi dan menari",
+        "Anggota yang selalu diingat saat tertangkap kamera"
+      ]
+    },
+    {
+      "q": "Apa yang kamu lakukan dalam situasi sulit?",
+      "a": [
+        "Merapikan fakta dan mengusulkan langkah berikutnya",
+        "Mengatakan pendapatku secara langsung",
+        "Meminta bantuan orang yang kupercaya",
+        "Menyesuaikan diri dan mengambil peran yang dibutuhkan"
+      ]
+    },
+    {
+      "q": "Apa yang kamu lakukan saat difoto?",
+      "a": [
+        "Mencoba sudut dan pose sampai pas",
+        "Tersenyum dengan tanda V",
+        "Berpose dinamis penuh gerak",
+        "Memasang wajah serius seperti potret seniman"
+      ]
+    },
+    {
+      "q": "Musik apa yang paling kamu suka?",
+      "a": [
+        "Balada emosional atau R&B",
+        "Hip-hop atau rap dengan beat kuat",
+        "EDM atau dance-pop yang bikin bergerak",
+        "Apa saja, tidak terpaku pada satu genre"
+      ]
+    },
+    {
+      "q": "Julukan apa yang mungkin diberikan temanmu?",
+      "a": [
+        "Kapten, ketua, orang yang diandalkan",
+        "Ahli gaya",
+        "Si bungsu yang ceria",
+        "Si keren yang punya gaya sendiri"
+      ]
+    },
+    {
+      "q": "Kemampuan apa yang paling kamu yakini?",
+      "a": [
+        "Mengungkapkan perasaan dan berbicara di depan umum",
+        "Stamina dan koordinasi tubuh",
+        "Meyakinkan dan menyatukan orang",
+        "Cepat belajar dan beradaptasi"
+      ]
+    },
+    {
+      "q": "Apa yang membantumu saat stres?",
+      "a": [
+        "Mencari penghiburan dari orang yang kupercaya",
+        "Bernyanyi sampai perasaan lega",
+        "Menulis untuk merapikan pikiran",
+        "Berolahraga atau menari untuk melepas energi"
+      ]
+    },
+    {
+      "q": "Mana yang paling menggambarkan gaya berpakaianmu?",
+      "a": [
+        "Mengikuti tren dan tertata",
+        "Streetwear bernuansa hip-hop",
+        "Cerah, lucu, dan kasual",
+        "Serbabisa, sesuai acara"
+      ]
+    },
+    {
+      "q": "Seperti apa kamu sepuluh tahun lagi?",
+      "a": [
+        "Memimpin tim atau organisasi",
+        "Menjadi ahli di bidangku",
+        "Seniman yang bebas keliling dunia",
+        "Aktif di beberapa bidang sekaligus"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "name": "Vokalis utama",
+      "text": "Kamu menaruh perasaan di dalam suara. Saat nada tinggi datang, semua penonton terdiam mendengarkan."
+    },
+    {
+      "name": "Leader",
+      "text": "Kamu tahu keadaan setiap orang. Kata “siap?” terakhir sebelum naik panggung selalu darimu."
+    },
+    {
+      "name": "Rapper utama",
+      "text": "Kamu bicara apa adanya. Saat bagianmu mulai, irama lagu berubah."
+    },
+    {
+      "name": "Penari utama",
+      "text": "Kamu bicara lewat gerakan. Saat dance break, semua mata mengikutimu."
+    },
+    {
+      "name": "Visual",
+      "text": "Kamu tahu cara diingat. Kamera menyorotmu satu detik dan itu sudah jadi sampul."
+    },
+    {
+      "name": "Maknae (si bungsu)",
+      "text": "Kamu membuat suasana ringan. Saat grup lelah, senyummu yang dicari dulu."
+    },
+    {
+      "name": "All-rounder",
+      "text": "Kamu datang ke tempat yang kosong. Vokal, tari, atau rap: tanpamu panggung terasa berlubang."
+    }
+  ],
+  "v2": {
+    "back": "Pertanyaan sebelumnya",
+    "bars": "Skor dari 12 jawabanmu",
+    "team": "Bentuk grupmu",
+    "lead": "Ketuk posisi temanmu untuk memanggil mereka ke panggung. Ketuk orang di panggung untuk menghapusnya.",
+    "you": "Kamu",
+    "open": "Masih kosong: {roles}",
+    "full": "Tujuh posisi sudah lengkap. Siap debut!",
+    "send": "Kirim tes ke teman",
+    "save": "Simpan sebagai gambar",
+    "hold": "Tekan lama gambar untuk menyimpannya.",
+    "close": "Tutup",
+    "next": "Coba salah satu ini",
+    "share": "Tes posisi K-POP: kalau debut, apa peranmu di grup?",
+    "tests": {
+      "animal": {
+        "name": "Tes Kepribadian Hewan",
+        "line": "Temukan hewan batin Anda"
+      },
+      "city": {
+        "name": "Tes Kota MBTI",
+        "line": "Kota mana yang cocok dengan MBTI-mu?"
+      },
+      "stress": {
+        "name": "Pemeriksa Tingkat Stres",
+        "line": "Ukur tingkat stres Anda"
+      },
+      "future": {
+        "name": "10 Tahun Kemudian",
+        "line": "Temukan diri masa depan Anda"
+      }
+    }
   }
 }

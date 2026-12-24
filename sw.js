@@ -1,9 +1,10 @@
-const CACHE_NAME = 'kpop-position-v15-persona-theme';
+const CACHE_NAME = 'kpop-position-v16-group-stage';
 const ASSETS = [
     './',
     './index.html',
     './css/style.css',
     './js/data.js',
+    './js/stage.js',
     './js/app.js',
     './js/i18n.js',
     './js/locales/de.json',

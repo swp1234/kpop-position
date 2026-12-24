@@ -22,24 +22,11 @@
     "meta1": "12 Questions",
     "meta2": "About 2 min",
     "meta3": "7 Positions",
-    "startBtn": "Find My Position - Free",
-    "previewLabel": "Q1.",
-    "previewQuestion": "When you go to karaoke with friends, what do you do?",
-    "microCopy": "About 2 min · Instant shareable result"
-  },
-  "loading": {
-    "text": "Analyzing your position scores…"
+    "startBtn": "Find My Position - Free"
   },
   "result": {
-    "playfulHeading": "🎤 Your K-POP Role Result",
-    "spectrumHeading": "📊 Position Compatibility Spectrum",
     "subtitle": "Your best matching idol position",
-    "descriptionTemplate": "Your choices gave the highest score to the “{type}” position in this quiz.",
-    "roleLabel": "K-POP Role Analysis",
-    "shareBtn": "📤 Share Result",
-    "saveImageBtn": "📸 Save Result Card",
-    "retryBtn": "🔄 Try Again",
-    "relatedTests": "🧪 Recommended Quizzes"
+    "retryBtn": "Try Again"
   },
   "relatedTests": {
     "animalPersonality": "Animal Personality",
@@ -53,26 +40,8 @@
     "roleRoster": "K-pop Role Roster Planner"
   },
   "share": {
-    "title": "Share Your Result",
-    "subtitle": "Compare your K-POP position with friends 🎤",
-    "nativeShare": "📤 Share from this device",
-    "shareClose": "Close share dialog",
-    "twitter": "𝕏 / Twitter",
-    "facebook": "Facebook",
-    "copyForKakao": "Copy for KakaoTalk",
-    "copyLink": "Copy Link",
-    "copied": "Copied to clipboard! 🎤",
-    "copyUnavailable": "Clipboard access is unavailable.",
-    "shareUnavailable": "Sharing cancelled or unavailable.",
-    "compareWith": "🤝 Compare results with friends",
-    "inviteText": "My K-POP idol role is {type}! {emoji} Find yours too 👇",
-    "or": "or"
-  },
-  "engage": {
-    "result1": "Main Vocal — High-note power and emotional delivery",
-    "result2": "Main Dancer — Center of synchronized stage choreography",
-    "result3": "Visual — Unforgettable aura and photogenic presence",
-    "result4": "All-Rounder — Complete mastery across vocal, rap, and dance"
+    "copied": "Copied to clipboard!",
+    "copyUnavailable": "Clipboard access is unavailable."
   },
   "about": {
     "toggle": "About the K-POP Role Quiz",
@@ -114,13 +83,6 @@
     "questionAnnouncement": "Question {current} of {total}: {question}",
     "resultAnnouncement": "Result: {type}. {detail}"
   },
-  "canvas": {
-    "topLabel": "MY K-POP IDOL POSITION",
-    "boundary1": "Based on 12 situational answer scores",
-    "boundary2": "Not an official agency casting or talent evaluation",
-    "cta": "Find your idol position 👇",
-    "hashtags": "#KPOPRole #IdolQuiz #DopaBrain"
-  },
   "game": {
     "back": "DopaBrain Home"
   },
@@ -134,5 +96,178 @@
     "book2Author": "Stephan Lee · Idol Training Story",
     "cta": "View Book",
     "disclosure": "Some outbound bookstore links may earn a small affiliate commission at no extra cost to you."
+  },
+  "quiz": [
+    {
+      "q": "When you go to karaoke with friends, what do you do?",
+      "a": [
+        "Take the mic and confidently handle the big high-note section",
+        "Pick the song order and keep the room energized",
+        "Look for a rap verse and deliver it with style",
+        "Add some choreography and dance along for fun"
+      ]
+    },
+    {
+      "q": "What role do you take in a team project?",
+      "a": [
+        "Volunteer for the final presentation and rehearse it thoroughly",
+        "Coordinate the team and keep everyone moving in one direction",
+        "Design clear slides with polished visual details",
+        "Take on whatever needs doing and adapt quickly"
+      ]
+    },
+    {
+      "q": "What are you like on social media?",
+      "a": [
+        "I often post selfies and outfit-of-the-day photos",
+        "I share favorite tracks and thoughtful captions",
+        "I post cute everyday moments and food clips",
+        "I reply actively and keep conversations going"
+      ]
+    },
+    {
+      "q": "Which member catches your attention most during a performance?",
+      "a": [
+        "The vocalist whose live performance carries the emotion",
+        "The dancer anchoring sharp, synchronized choreography",
+        "The versatile member who moves comfortably between parts",
+        "The member with memorable styling and camera presence"
+      ]
+    },
+    {
+      "q": "How do you respond to a difficult situation?",
+      "a": [
+        "Organize the facts and suggest a practical next step",
+        "Say what I think directly and clearly",
+        "Ask people I trust for help",
+        "Stay flexible and fill whichever role is needed"
+      ]
+    },
+    {
+      "q": "What do you do when someone takes your photo?",
+      "a": [
+        "Test angles and poses until the composition feels right",
+        "Flash a cheerful V sign",
+        "Strike a dynamic pose with plenty of movement",
+        "Go for a serious, creative portrait"
+      ]
+    },
+    {
+      "q": "Which kind of music do you enjoy most?",
+      "a": [
+        "Emotional ballads or R&B",
+        "Beat-driven hip-hop or rap",
+        "EDM or dance-pop that makes me want to move",
+        "A little of everything—I do not stick to one genre"
+      ]
+    },
+    {
+      "q": "Which nickname would your friends be most likely to give you?",
+      "a": [
+        "The coordinator, captain, or person everyone relies on",
+        "The best-dressed friend or style expert",
+        "The cheerful youngest-at-heart",
+        "The cool, original one with a distinct point of view"
+      ]
+    },
+    {
+      "q": "Which ability do you feel most confident about?",
+      "a": [
+        "Expressing ideas and presenting them clearly",
+        "Stamina and physical coordination",
+        "Persuading people and bringing a group together",
+        "Learning new things and adapting quickly"
+      ]
+    },
+    {
+      "q": "What helps you when you feel stressed?",
+      "a": [
+        "Reaching out to someone I trust for comfort",
+        "Singing until I have worked through the feeling",
+        "Writing down my thoughts in notes or a journal",
+        "Using exercise or dance to release some energy"
+      ]
+    },
+    {
+      "q": "Which description fits your fashion style best?",
+      "a": [
+        "Trend-aware and carefully put together",
+        "Streetwear with hip-hop influences",
+        "Bright, playful, and casual",
+        "Versatile—I dress to suit the occasion"
+      ]
+    },
+    {
+      "q": "How do you imagine yourself ten years from now?",
+      "a": [
+        "Leading a team or organization",
+        "Working as a recognized specialist in my field",
+        "Building a creative career while experiencing the world",
+        "Contributing across several fields as a versatile collaborator"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "name": "Main Vocal",
+      "text": "You put feeling into your voice. When the high note of the chorus arrives, the whole room listens."
+    },
+    {
+      "name": "Leader",
+      "text": "You notice how everyone is doing. The last “ready?” before the stage is always yours."
+    },
+    {
+      "name": "Main Rapper",
+      "text": "You say what you think. When your part starts, the rhythm of the song changes."
+    },
+    {
+      "name": "Main Dancer",
+      "text": "You speak with your body. In the dance break, every eye follows you."
+    },
+    {
+      "name": "Visual",
+      "text": "You know how to be remembered. The camera turns to you for one second and the cover is done."
+    },
+    {
+      "name": "Maknae",
+      "text": "You make the room lighter. When the group is tired, they look for your smile first."
+    },
+    {
+      "name": "All-Rounder",
+      "text": "You go where someone is missing. Vocals, dance or rap: without you the stage has a gap."
+    }
+  ],
+  "v2": {
+    "back": "Previous question",
+    "bars": "How your 12 answers add up",
+    "team": "Build your group",
+    "lead": "Tap your friends’ positions to call them on stage. Tap someone on stage to remove them.",
+    "you": "You",
+    "open": "Still open: {roles}",
+    "full": "All seven positions are filled. Ready to debut!",
+    "send": "Send the test to friends",
+    "save": "Save as a picture",
+    "hold": "Press and hold the picture to save it.",
+    "close": "Close",
+    "next": "Try one of these next",
+    "share": "K-POP position test: if you debuted, what would your role in the group be?",
+    "tests": {
+      "animal": {
+        "name": "Animal Personality Test",
+        "line": "Find your inner animal"
+      },
+      "city": {
+        "name": "MBTI City Test",
+        "line": "Which city matches your MBTI?"
+      },
+      "stress": {
+        "name": "Stress Level Check",
+        "line": "Measure your stress level"
+      },
+      "future": {
+        "name": "10 Years From Now",
+        "line": "Discover your future archetype"
+      }
+    }
   }
 }

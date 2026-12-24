@@ -113,7 +113,11 @@ class I18n {
         const requestedLang = new URLSearchParams(window.location.search).get('lang');
         if (this.supportedLanguages.includes(requestedLang)) return requestedLang;
         if (requestedLang !== null) this.replaceLanguageQuery('en');
-        return 'en';
+        let saved = null;
+        try { saved = localStorage.getItem('app_language'); } catch (_) {}
+        if (this.supportedLanguages.includes(saved)) return saved;
+        const browser = (navigator.languages || [navigator.language || 'en']).map(tag => tag.split('-')[0]);
+        return browser.find(tag => this.supportedLanguages.includes(tag)) || 'en';
     }
 
     replaceLanguageQuery(lang) {
@@ -168,6 +172,7 @@ class I18n {
         if (requestId !== this.languageRequestId) return false;
 
         this.currentLang = resolvedLang;
+        if (updateQuery) try { localStorage.setItem('app_language', resolvedLang); } catch (_) {}
         if (updateQuery || resolvedLang !== requestedLang) this.replaceLanguageQuery(resolvedLang);
         this.updateUI();
         window.dispatchEvent(new CustomEvent('dopabrain:languagechange', {

@@ -22,24 +22,11 @@
     "meta1": "12 questions",
     "meta2": "Environ 2 minutes",
     "meta3": "7 positions",
-    "startBtn": "Découvrir ma position - Gratuit",
-    "previewLabel": "Q1.",
-    "previewQuestion": "Au karaoké avec des amis, que faites-vous ?",
-    "microCopy": "Environ 2 minutes · Résultat à partager"
-  },
-  "loading": {
-    "text": "Calcul de vos scores…"
+    "startBtn": "Découvrir ma position - Gratuit"
   },
   "result": {
-    "playfulHeading": "🎤 Votre rôle dans la K-POP",
-    "spectrumHeading": "📊 Répartition par position",
     "subtitle": "La position qui vous correspond le mieux",
-    "descriptionTemplate": "Vos réponses ont donné le score le plus élevé à la position « {type} » dans ce quiz.",
-    "roleLabel": "Analyse de votre rôle K-POP",
-    "shareBtn": "📤 Partager le résultat",
-    "saveImageBtn": "📸 Enregistrer la carte",
-    "retryBtn": "🔄 Recommencer",
-    "relatedTests": "🧪 Tests recommandés"
+    "retryBtn": "Recommencer"
   },
   "relatedTests": {
     "animalPersonality": "Personnalité animale",
@@ -53,26 +40,8 @@
     "roleRoster": "Planificateur de rôles K-pop"
   },
   "share": {
-    "title": "Partagez votre résultat",
-    "subtitle": "Comparez votre position K-POP avec vos amis 🎤",
-    "nativeShare": "📤 Partager depuis cet appareil",
-    "shareClose": "Fermer la fenêtre de partage",
-    "twitter": "𝕏 / Twitter",
-    "facebook": "Facebook",
-    "copyForKakao": "Copier pour KakaoTalk",
-    "copyLink": "Copy Link",
-    "copied": "Copié ! 🎤",
-    "copyUnavailable": "Le presse-papiers n’est pas accessible.",
-    "shareUnavailable": "Partage annulé ou indisponible.",
-    "compareWith": "🤝 Comparer les résultats entre amis",
-    "inviteText": "Mon rôle dans la K-POP : {type} ! {emoji} Découvrez le vôtre 👇",
-    "or": "or"
-  },
-  "engage": {
-    "result1": "Main Vocal — Notes hautes et émotion",
-    "result2": "Main Dancer — Le centre de la chorégraphie",
-    "result3": "Visual — Une présence inoubliable",
-    "result4": "All-Rounder — Chante, rappe et danse"
+    "copied": "Copié !",
+    "copyUnavailable": "Le presse-papiers n’est pas accessible."
   },
   "about": {
     "toggle": "À propos du quiz des rôles K-POP",
@@ -114,13 +83,6 @@
     "questionAnnouncement": "Question {current} sur {total} : {question}",
     "resultAnnouncement": "Résultat : {type}. {detail}"
   },
-  "canvas": {
-    "topLabel": "MA POSITION K-POP",
-    "boundary1": "D’après 12 réponses à des situations",
-    "boundary2": "Ni audition ni évaluation officielle",
-    "cta": "Trouvez votre position 👇",
-    "hashtags": "#RoleKPOP #QuizIdol #DopaBrain"
-  },
   "game": {
     "back": "DopaBrain Home"
   },
@@ -134,5 +96,178 @@
     "book2Author": "Stephan Lee · Récit de formation idol",
     "cta": "Voir le livre",
     "disclosure": "Certains liens externes vers des librairies peuvent générer une petite commission sans surcoût."
+  },
+  "quiz": [
+    {
+      "q": "Au karaoké avec des amis, que faites-vous ?",
+      "a": [
+        "Je prends le micro et j’assure les notes aiguës",
+        "J’organise les chansons et je mets l’ambiance",
+        "Je cherche un passage rap et je le fais avec style",
+        "J’ajoute une chorégraphie et je danse"
+      ]
+    },
+    {
+      "q": "Quel rôle prenez-vous dans un travail d’équipe ?",
+      "a": [
+        "Je me propose pour la présentation finale et je la répète",
+        "Je coordonne le groupe vers un même but",
+        "Je crée un support beau et soigné",
+        "Je fais ce qui manque et je m’adapte vite"
+      ]
+    },
+    {
+      "q": "Comment êtes-vous sur les réseaux ?",
+      "a": [
+        "Je poste des selfies et ma tenue du jour",
+        "Je partage des morceaux et des textes sensibles",
+        "Je poste des moments mignons et des plats",
+        "Je réponds beaucoup et j’entretiens la conversation"
+      ]
+    },
+    {
+      "q": "En concert, quel membre attire le plus votre regard ?",
+      "a": [
+        "La voix qui émeut en direct",
+        "La personne au centre de la chorégraphie",
+        "Le membre complet qui chante et danse",
+        "Le visage qu’on retient à chaque plan"
+      ]
+    },
+    {
+      "q": "Que faites-vous face à une situation difficile ?",
+      "a": [
+        "Je clarifie les faits et je propose la suite",
+        "Je dis franchement ce que je pense",
+        "Je demande de l’aide à quelqu’un de confiance",
+        "Je m’adapte et je prends le rôle nécessaire"
+      ]
+    },
+    {
+      "q": "Que faites-vous quand on vous prend en photo ?",
+      "a": [
+        "Je teste angles et poses jusqu’à trouver la bonne",
+        "Je fais un V avec le sourire",
+        "Je prends une pose pleine de mouvement",
+        "Je garde un air sérieux, façon portrait d’artiste"
+      ]
+    },
+    {
+      "q": "Quelle musique aimez-vous le plus ?",
+      "a": [
+        "Les ballades émouvantes ou le R&B",
+        "Le hip-hop ou le rap bien rythmé",
+        "L’EDM ou la dance pop qui fait bouger",
+        "Un peu de tout, sans genre fixe"
+      ]
+    },
+    {
+      "q": "Quel surnom vos amis vous donneraient-ils ?",
+      "a": [
+        "Capitaine, chef, la personne fiable",
+        "L’expert en style",
+        "Le petit dernier joyeux",
+        "L’original au style bien à lui"
+      ]
+    },
+    {
+      "q": "En quelle capacité avez-vous le plus confiance ?",
+      "a": [
+        "Exprimer des émotions et parler en public",
+        "L’endurance et la coordination",
+        "Convaincre et rassembler",
+        "Apprendre et m’adapter vite"
+      ]
+    },
+    {
+      "q": "Qu’est-ce qui vous aide en cas de stress ?",
+      "a": [
+        "Chercher du réconfort auprès d’un proche",
+        "Chanter jusqu’à laisser sortir l’émotion",
+        "Écrire pour ranger mes idées",
+        "Bouger ou danser pour dépenser mon énergie"
+      ]
+    },
+    {
+      "q": "Qu’est-ce qui décrit le mieux votre style ?",
+      "a": [
+        "Tendance et bien assorti",
+        "Streetwear inspiré du hip-hop",
+        "Vif, mignon et décontracté",
+        "Polyvalent, selon l’occasion"
+      ]
+    },
+    {
+      "q": "Où vous voyez-vous dans dix ans ?",
+      "a": [
+        "À la tête d’une équipe ou d’une organisation",
+        "Spécialiste de mon domaine",
+        "Artiste libre qui parcourt le monde",
+        "Actif dans plusieurs domaines"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "name": "Voix principale",
+      "text": "Vous mettez l’émotion dans votre voix. Quand la note aiguë du refrain arrive, toute la salle écoute."
+    },
+    {
+      "name": "Leader",
+      "text": "Vous voyez comment va chacun. Le dernier « prêts ? » avant l’entrée en scène vient toujours de vous."
+    },
+    {
+      "name": "Rap principal",
+      "text": "Vous dites les choses franchement. Quand votre partie commence, le rythme du morceau change."
+    },
+    {
+      "name": "Danse principale",
+      "text": "Vous parlez avec le corps. Pendant le dance break, tous les yeux vous suivent."
+    },
+    {
+      "name": "Visual",
+      "text": "Vous savez rester en mémoire. Une seconde de caméra, et la couverture est faite."
+    },
+    {
+      "name": "Maknae (benjamin)",
+      "text": "Vous rendez l’air plus léger. Quand le groupe fatigue, il cherche d’abord votre sourire."
+    },
+    {
+      "name": "All-rounder",
+      "text": "Vous allez là où il manque quelqu’un. Chant, danse ou rap : sans vous, la scène a un trou."
+    }
+  ],
+  "v2": {
+    "back": "Question précédente",
+    "bars": "Le total de vos 12 réponses",
+    "team": "Formez votre groupe",
+    "lead": "Touchez la position de vos amis pour les faire monter sur scène. Touchez une personne sur scène pour la retirer.",
+    "you": "Vous",
+    "open": "Il manque : {roles}",
+    "full": "Les sept positions sont prises. Prêts à débuter !",
+    "send": "Envoyer le test à des amis",
+    "save": "Enregistrer en image",
+    "hold": "Appuyez longuement sur l’image pour l’enregistrer.",
+    "close": "Fermer",
+    "next": "Essayez ensuite",
+    "share": "Test de position K-POP : si vous débutiez, quel serait votre rôle dans le groupe ?",
+    "tests": {
+      "animal": {
+        "name": "Test de Personnalité Animale",
+        "line": "Trouvez votre animal intérieur"
+      },
+      "city": {
+        "name": "Test Ville MBTI",
+        "line": "Quelle ville correspond à votre MBTI?"
+      },
+      "stress": {
+        "name": "Vérificateur de Niveau de Stress",
+        "line": "Mesurez votre niveau de stress"
+      },
+      "future": {
+        "name": "10 Ans Plus Tard",
+        "line": "Découvrez votre futur moi"
+      }
+    }
   }
 }
