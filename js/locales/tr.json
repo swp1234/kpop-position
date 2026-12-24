@@ -13,7 +13,7 @@
   "boundary": {
     "intro": "Eğlence testi · resmi seçme veya yetenek değerlendirmesi değildir.",
     "result": "Bu sonuç, bu oturumdaki 12 yanıtını yansıtır. Resmi bir pozisyon veya yetenek testi değildir.",
-    "spectrum": "Çubuklar 12 yanıtının dağılımını gösterir, toplumla karşılaştırma değildir.",
+    "spectrum": "Çubuklar 12 yanıtının dağılımını gösterir, başkalarıyla karşılaştırma değildir.",
     "tieRule": "Birincilikte eşitlik olursa iki pozisyon birlikte gösterilir. Üç ya da daha fazlası eşitse ikisini yanıtlarının birleşimi seçer."
   },
   "intro": {
@@ -84,18 +84,18 @@
     "resultAnnouncement": "Sonuç: {type}. {detail}"
   },
   "game": {
-    "back": "DopaBrain Home"
+    "back": "DopaBrain Ana Sayfa"
   },
   "curated": {
     "kicker": "ÖNERİLEN OKUMALAR",
-    "title": "K-Pop Sahne Arkasını Keşfet",
+    "title": "K-Pop'un Sahne Arkasını Keşfet",
     "subtitle": "Stajyer kültürü, yaratıcı yönetim ve küresel hayranlık üzerine öne çıkan kitaplar.",
     "book1Title": "The Birth of Korean Cool",
     "book1Author": "Euny Hong · K-Kültür Tarihi",
     "book2Title": "K-Pop Confidential",
-    "book2Author": "Stephan Lee · İdol Stajyer Hikayesi",
+    "book2Author": "Stephan Lee · İdol Stajyer Hikâyesi",
     "cta": "Kitabı Gör",
-    "disclosure": "Bazı harici kitap bağlantıları size ek maliyet çıkarmadan küçük bir satış ortaklığı komisyonu kazandırabilir."
+    "disclosure": "Bazı harici kitap bağlantılarından, sana ek maliyet çıkmadan küçük bir satış ortaklığı komisyonu kazanılabilir."
   },
   "quiz": [
     {
@@ -254,7 +254,7 @@
     "tests": {
       "animal": {
         "name": "Hayvan Kişilik Testi",
-        "line": "İç hayvanınızı bulun"
+        "line": "İçindeki hayvanı bul"
       },
       "city": {
         "name": "MBTI Şehir Testi",
@@ -262,11 +262,11 @@
       },
       "stress": {
         "name": "Stres Seviyesi Kontrolü",
-        "line": "Stres seviyenizi ölçün"
+        "line": "Stres seviyeni ölç"
       },
       "future": {
-        "name": "10 Yıl Sonra",
-        "line": "Gelecek öz-arketipi keşfedin"
+        "name": "10 Yıl Sonraki Ben",
+        "line": "Gelecekteki hâlini keşfet"
       }
     }
   },

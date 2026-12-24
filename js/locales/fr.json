@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "Test de Rôle K-POP - Quelle serait ta position dans un groupe ? | DopaBrain",
+    "title": "Test de Rôle K-POP - Quelle serait votre position dans un groupe ? | DopaBrain",
     "description": "Découvrez votre position dans un groupe de K-POP en 12 questions : chant, danse, rap, leader, visual, maknae ou all-rounder.",
     "ogDescription": "Si vous débutiez dans un groupe de K-POP, quel serait votre rôle ? Réponse en 12 situations du quotidien.",
     "skipLink": "Aller au contenu principal",
@@ -18,7 +18,7 @@
   },
   "intro": {
     "title": "Test de Rôle K-POP",
-    "subtitle": "Quelle position d'idole K-pop te correspond le mieux ?",
+    "subtitle": "Quelle position d'idole K-pop vous correspond le mieux ?",
     "meta1": "12 questions",
     "meta2": "Environ 2 minutes",
     "meta3": "7 positions",
@@ -76,7 +76,7 @@
     "a3": "Chaque réponse aux 12 situations ajoute des points à une ou plusieurs positions. Celle qui en a le plus s’affiche.",
     "q4": "Que veut dire « all-rounder » ou « ace » ?",
     "a4": "Un membre d’un bon niveau en chant, danse et rap, capable d’assurer presque toutes les parties.",
-    "q5": "Le quiz mesure-t-il si je suis prêt pour une audition ?",
+    "q5": "Le quiz mesure-t-il si j’ai le niveau pour une audition ?",
     "a5": "Non. C’est un quiz de divertissement ; il n’évalue ni le talent ni la préparation à une audition."
   },
   "accessibility": {
@@ -84,7 +84,7 @@
     "resultAnnouncement": "Résultat : {type}. {detail}"
   },
   "game": {
-    "back": "DopaBrain Home"
+    "back": "Accueil DopaBrain"
   },
   "curated": {
     "kicker": "LECTURES CHOISIES",
@@ -165,9 +165,9 @@
       "q": "Quel surnom vos amis vous donneraient-ils ?",
       "a": [
         "Capitaine, chef, la personne fiable",
-        "L’expert en style",
-        "Le petit dernier joyeux",
-        "L’original au style bien à lui"
+        "L’icône de style",
+        "Le bébé joyeux de la bande",
+        "L’esprit original, au style bien à part"
       ]
     },
     {
@@ -229,7 +229,7 @@
       "text": "Vous savez rester en mémoire. Une seconde de caméra, et la couverture est faite."
     },
     {
-      "name": "Maknae (benjamin)",
+      "name": "Maknae",
       "text": "Vous rendez l’air plus léger. Quand le groupe fatigue, il cherche d’abord votre sourire."
     },
     {
@@ -258,15 +258,15 @@
       },
       "city": {
         "name": "Test Ville MBTI",
-        "line": "Quelle ville correspond à votre MBTI?"
+        "line": "Quelle ville correspond à votre MBTI ?"
       },
       "stress": {
-        "name": "Vérificateur de Niveau de Stress",
+        "name": "Test du niveau de stress",
         "line": "Mesurez votre niveau de stress"
       },
       "future": {
-        "name": "10 Ans Plus Tard",
-        "line": "Découvrez votre futur moi"
+        "name": "Dans 10 ans",
+        "line": "Découvrez qui vous serez"
       }
     }
   },
@@ -351,7 +351,7 @@
       ],
       [
         "Vous ne vous laissez pas simplement photographier : vous cherchez le cadre qui vous plaît. Même une seule image mérite votre soin.",
-        "Vous avez préféré avoir l’air heureux plutôt qu’imposant. Plaisanter vous détend devant l’objectif.",
+        "Vous avez préféré la bonne humeur à l’air imposant. Plaisanter vous détend devant l’objectif.",
         "Rester immobile vous semblait dommage. Même sur une photo, vous laissez du mouvement.",
         "Vous avez préféré une ambiance à un sourire. Vous voulez qu’une émotion tienne en une image."
       ],
@@ -359,7 +359,7 @@
         "Vous avez choisi des chansons où la voix s’installe doucement. L’émotion est la première chose que vous entendez.",
         "Vous avez choisi un beat fort et des mots nets. La musique qui a quelque chose à dire vous attire.",
         "Vous avez choisi des morceaux qui vous font bouger, au sens propre. Vos pieds savent en premier si un titre est bon.",
-        "Vous ne vous êtes pas fixé un genre. Quelle que soit la chanson, vous lui trouveriez une qualité."
+        "Vous n’avez pas choisi de genre. Quelle que soit la chanson, vous lui trouveriez une qualité."
       ],
       [
         "Vos amis pensent à ce surnom quand il leur faut un appui. Dans le groupe de discussion, vous écrivez « bon, 19 h alors ».",

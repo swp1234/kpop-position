@@ -84,7 +84,7 @@
     "resultAnnouncement": "परिणाम: {type}. {detail}"
   },
   "game": {
-    "back": "DopaBrain Home"
+    "back": "DopaBrain होम"
   },
   "curated": {
     "kicker": "चयनित पुस्तकें",
@@ -95,7 +95,7 @@
     "book2Title": "K-Pop Confidential",
     "book2Author": "Stephan Lee · आइडल प्रशिक्षण कथा",
     "cta": "पुस्तक देखें",
-    "disclosure": "कुछ बाहरी बुकस्टोर लिंक से बिना अतिरिक्त लागत के संबद्ध कमीशन प्राप्त हो सकता है।"
+    "disclosure": "कुछ बाहरी बुकस्टोर लिंक से ख़रीदने पर हमें थोड़ा कमीशन मिल सकता है। आपको कोई अतिरिक्त पैसा नहीं देना पड़ता।"
   },
   "quiz": [
     {

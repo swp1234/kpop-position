@@ -18,7 +18,7 @@
   },
   "intro": {
     "title": "K-POP Rollen-Test",
-    "subtitle": "Welche K-Pop Rolle passt am besten zu dir?",
+    "subtitle": "Welche K-Pop-Rolle passt am besten zu dir?",
     "meta1": "12 Fragen",
     "meta2": "Etwa 2 Minuten",
     "meta3": "7 Positionen",
@@ -84,7 +84,7 @@
     "resultAnnouncement": "Ergebnis: {type}. {detail}"
   },
   "game": {
-    "back": "DopaBrain Home"
+    "back": "DopaBrain-Startseite"
   },
   "curated": {
     "kicker": "KURATIERTE LEKTÜRE",
@@ -229,7 +229,7 @@
       "text": "Du weißt, wie man im Kopf bleibt. Eine Sekunde Kamera, und das Titelbild steht."
     },
     {
-      "name": "Maknae (Jüngste)",
+      "name": "Maknae (Nesthäkchen)",
       "text": "Du machst alles leichter. Ist die Gruppe müde, sucht sie zuerst dein Lächeln."
     },
     {
@@ -261,8 +261,8 @@
         "line": "Welche Stadt passt zu deinem MBTI?"
       },
       "stress": {
-        "name": "Stressabbau-Check",
-        "line": "Messen Sie Ihren Stresslevel"
+        "name": "Stress-Check",
+        "line": "Miss dein Stresslevel"
       },
       "future": {
         "name": "In 10 Jahren",

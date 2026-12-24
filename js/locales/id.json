@@ -13,7 +13,7 @@
   "boundary": {
     "intro": "Kuis hiburan · bukan audisi atau penilaian bakat resmi.",
     "result": "Hasil ini mencerminkan 12 jawabanmu di sesi ini. Ini bukan posisi resmi atau tes bakat.",
-    "spectrum": "Batang ini menunjukkan sebaran 12 jawabanmu, bukan persentil masyarakat.",
+    "spectrum": "Batang ini menunjukkan sebaran 12 jawabanmu, bukan perbandingan dengan orang lain.",
     "tieRule": "Kalau posisi pertama seri, keduanya ditampilkan. Kalau tiga atau lebih seri, kombinasi jawabanmu yang memilih dua di antaranya."
   },
   "intro": {
@@ -84,14 +84,14 @@
     "resultAnnouncement": "Hasil: {type}. {detail}"
   },
   "game": {
-    "back": "DopaBrain Home"
+    "back": "Beranda DopaBrain"
   },
   "curated": {
     "kicker": "BACAAN PILIHAN",
     "title": "Selami Dunia Kreatif K-Pop",
     "subtitle": "Kisah di balik panggung tentang budaya trainee, koreografi, dan fandom global.",
     "book1Title": "The Birth of Korean Cool",
-    "book1Author": "Euny Hong · Sejarah Budaya K",
+    "book1Author": "Euny Hong · Sejarah Budaya Korea",
     "book2Title": "K-Pop Confidential",
     "book2Author": "Stephan Lee · Kisah Dunia Trainee",
     "cta": "Lihat Buku",
@@ -249,24 +249,24 @@
     "save": "Simpan sebagai gambar",
     "hold": "Tekan lama gambar untuk menyimpannya.",
     "close": "Tutup",
-    "next": "Coba salah satu ini",
+    "next": "Coba salah satu tes ini",
     "share": "Tes posisi K-POP: kalau debut, apa peranmu di grup?",
     "tests": {
       "animal": {
         "name": "Tes Kepribadian Hewan",
-        "line": "Temukan hewan batin Anda"
+        "line": "Temukan hewan di dalam dirimu"
       },
       "city": {
         "name": "Tes Kota MBTI",
         "line": "Kota mana yang cocok dengan MBTI-mu?"
       },
       "stress": {
-        "name": "Pemeriksa Tingkat Stres",
-        "line": "Ukur tingkat stres Anda"
+        "name": "Cek Tingkat Stres",
+        "line": "Ukur tingkat stresmu"
       },
       "future": {
-        "name": "10 Tahun Kemudian",
-        "line": "Temukan diri masa depan Anda"
+        "name": "Diriku 10 Tahun Lagi",
+        "line": "Temukan dirimu di masa depan"
       }
     }
   },
@@ -299,7 +299,7 @@
       "Kamu mirip ketua kelas yang bernyanyi: di tengah reff pun, kamu memberi kode mata saat ada yang keluar tempo.",
       "Kamu membuka hati lewat melodi, lalu menuntaskan maksudmu lewat rap. Satu lagu memuat dua suaramu.",
       "Walau napas habis karena koreografi, kamu enggan melepas nada terakhir. Kamu mau dua-duanya.",
-      "Suaramu membawa perasaan dan ekspresimu menahannya. Sorotan penutup cocok untukmu.",
+      "Suaramu membawa perasaan dan ekspresimu membuatnya membekas. Sorotan penutup cocok untukmu.",
       "Di panggung kamu bernyanyi habis-habisan, begitu turun langsung bertanya, “Aku tadi bagus, kan?”",
       "Kamu mendalami bagianmu dan diam-diam menghafal bagian orang lain, untuk jaga-jaga.",
       "Kamu bicara tanpa berputar-putar dan langsung membawa kesimpulan. Rapat jadi lebih singkat.",
@@ -363,7 +363,7 @@
       ],
       [
         "Teman mengingat julukan ini saat butuh sandaran. Di grup chat, kamulah yang menulis “oke, jam tujuh ya”.",
-        "Teman mengingat julukan ini saat memilih baju. Mungkin mereka bertanya karena percaya pada matamu.",
+        "Teman mengingat julukan ini saat memilih baju. Mungkin mereka bertanya karena percaya pada seleramu.",
         "Teman mengingat julukan ini saat ingin memanjakan seseorang. Kamu membuat suasana berat sedikit lebih ringan.",
         "Teman mengingat julukan ini saat ingin mendengar pendapat lain. Ukuranmu sendiri datang sebelum tren."
       ],
