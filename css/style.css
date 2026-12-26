@@ -173,3 +173,4 @@ html[data-dopabrain-theme] #about-section, html[data-dopabrain-theme] #about-sec
 .today { margin: 20px -16px -18px; padding: 14px 16px 18px; border-top: 3px solid #111; background: #FFD21F; color: #111; }
 .panel .today h3 { margin-top: 0; color: #111 !important; }
 .panel .today p { margin: 0; color: #111 !important; }
+:root:root:root:root:root .today :is(h3,p){color:#111!important;-webkit-text-fill-color:#111!important}
