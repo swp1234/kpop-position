@@ -226,7 +226,7 @@
     // Share and picture
     async function share() {
         const data = { title: i18n.t('intro.title'), text: i18n.t('v2.share'), url: URL_NEUTRAL + '?lang=' + document.documentElement.lang };
-        const copy = async () => { await navigator.clipboard.writeText(`${data.text} ${data.url}`); return 'share.copied'; };
+        const copy = async () => { if (!await SaveShare.copy(`${data.text} ${data.url}`)) throw new DOMException("", "AbortError"); return 'share.copied'; };
         const native = async () => { await navigator.share(data); return ''; };
         for (const way of touch() ? [native, copy] : [copy, native]) {
             try {
