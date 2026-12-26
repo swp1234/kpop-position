@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kpop-position-v21-dark';
+const CACHE_NAME = 'kpop-position-v22-share';
 const ASSETS = [
     './',
     './index.html',
@@ -28,6 +28,7 @@ const SHARED = [
     '/portal/css/theme-d.css',
     '/portal/css/domains.css',
     '/portal/css/blog-monetization.css',
+    '/portal/js/save-share.js',
     '/portal/img/domains/persona/kpop-position.svg'
 ];
 const STATIC_PATHS = new Set(
